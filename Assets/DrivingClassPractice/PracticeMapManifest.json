@@ -1,0 +1,6029 @@
+{
+  "materials": [
+    {
+      "name": "DC_CurbStripe",
+      "textureSet": "CurbStripe",
+      "baseColorSrgb": [1, 1, 1, 1],
+      "metallic": 0.0,
+      "roughness": 0.68,
+      "normalScale": 0.55,
+      "emissionLinear": [0, 0, 0, 1]
+    },
+    {
+      "name": "DC_Concrete",
+      "textureSet": "Concrete",
+      "baseColorSrgb": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "normalScale": 0.45,
+      "emissionLinear": [
+        0.0,
+        0.0,
+        0.0,
+        1
+      ]
+    },
+    {
+      "name": "DC_Asphalt",
+      "textureSet": "Asphalt",
+      "baseColorSrgb": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "normalScale": 0.45,
+      "emissionLinear": [
+        0.0,
+        0.0,
+        0.0,
+        1
+      ]
+    },
+    {
+      "name": "DC_GalvanizedSteel",
+      "textureSet": "",
+      "baseColorSrgb": [
+        0.5699999996012601,
+        0.5999999947550138,
+        0.610000008801144,
+        1
+      ],
+      "metallic": 0.75,
+      "roughness": 0.3799999952316284,
+      "normalScale": 0.45,
+      "emissionLinear": [
+        0.0,
+        0.0,
+        0.0,
+        1
+      ]
+    },
+    {
+      "name": "DC_RedEnamel",
+      "textureSet": "",
+      "baseColorSrgb": [
+        0.700000005816421,
+        0.04499999925418884,
+        0.034999999022111296,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.4399999976158142,
+      "normalScale": 0.45,
+      "emissionLinear": [
+        0.0,
+        0.0,
+        0.0,
+        1
+      ]
+    },
+    {
+      "name": "DC_OffWhiteSign",
+      "textureSet": "",
+      "baseColorSrgb": [
+        0.8599999843661085,
+        0.8500000127184191,
+        0.7899999959075178,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.46000000834465027,
+      "normalScale": 0.45,
+      "emissionLinear": [
+        0.0,
+        0.0,
+        0.0,
+        1
+      ]
+    },
+    {
+      "name": "DC_GreenSignalHousing",
+      "textureSet": "",
+      "baseColorSrgb": [
+        0.12000000139546163,
+        0.25999999883394925,
+        0.21000000430493465,
+        1
+      ],
+      "metallic": 0.15000000596046448,
+      "roughness": 0.5,
+      "normalScale": 0.45,
+      "emissionLinear": [
+        0.0,
+        0.0,
+        0.0,
+        1
+      ]
+    },
+    {
+      "name": "DC_YellowPipe",
+      "textureSet": "YellowPipe",
+      "baseColorSrgb": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "normalScale": 0.45,
+      "emissionLinear": [
+        0.0,
+        0.0,
+        0.0,
+        1
+      ]
+    },
+    {
+      "name": "DC_GuideBlue",
+      "textureSet": "",
+      "baseColorSrgb": [
+        0.0700000015007213,
+        0.48000000468553666,
+        0.700000005816421,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.6499999761581421,
+      "normalScale": 0.45,
+      "emissionLinear": [
+        0.0,
+        0.0,
+        0.0,
+        1
+      ]
+    },
+    {
+      "name": "DC_GuideOrange",
+      "textureSet": "",
+      "baseColorSrgb": [
+        0.9300000033732305,
+        0.3999999974259806,
+        0.07999999887273415,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.6499999761581421,
+      "normalScale": 0.45,
+      "emissionLinear": [
+        0.0,
+        0.0,
+        0.0,
+        1
+      ]
+    },
+    {
+      "name": "DC_GuideGreen",
+      "textureSet": "",
+      "baseColorSrgb": [
+        0.12000000139546163,
+        0.5500000090900438,
+        0.2999999961013092,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.6499999761581421,
+      "normalScale": 0.45,
+      "emissionLinear": [
+        0.0,
+        0.0,
+        0.0,
+        1
+      ]
+    },
+    {
+      "name": "DC_WhitePaint",
+      "textureSet": "WhitePaint",
+      "baseColorSrgb": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "normalScale": 0.45,
+      "emissionLinear": [
+        0.0,
+        0.0,
+        0.0,
+        1
+      ]
+    },
+    {
+      "name": "DC_BlackRubber",
+      "textureSet": "",
+      "baseColorSrgb": [
+        0.0700000015007213,
+        0.07500000072856278,
+        0.0700000015007213,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.8399999737739563,
+      "normalScale": 0.45,
+      "emissionLinear": [
+        0.0,
+        0.0,
+        0.0,
+        1
+      ]
+    },
+    {
+      "name": "DC_YellowEnamel",
+      "textureSet": "",
+      "baseColorSrgb": [
+        0.8300000085287765,
+        0.610000008801144,
+        0.09999999991362188,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.47999998927116394,
+      "normalScale": 0.45,
+      "emissionLinear": [
+        0.0,
+        0.0,
+        0.0,
+        1
+      ]
+    },
+    {
+      "name": "DC_RedLens",
+      "textureSet": "",
+      "baseColorSrgb": [
+        0.8500000127184191,
+        0.034999999022111296,
+        0.019999999441206454,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.25,
+      "normalScale": 0.45,
+      "emissionLinear": [
+        0.2076213323124776,
+        0.0008126935080391556,
+        0.00046439629030808893,
+        1
+      ]
+    },
+    {
+      "name": "DC_HumanSkin",
+      "textureSet": "",
+      "baseColorSrgb": [
+        0.6200000002918433,
+        0.4300000078368356,
+        0.2900000038414875,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.6499999761581421,
+      "normalScale": 0.45,
+      "emissionLinear": [
+        0.0,
+        0.0,
+        0.0,
+        1
+      ]
+    },
+    {
+      "name": "DC_YellowLens",
+      "textureSet": "",
+      "baseColorSrgb": [
+        0.8999999981853642,
+        0.5600000132598122,
+        0.03999999888241291,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.25,
+      "normalScale": 0.45,
+      "emissionLinear": [
+        0.0,
+        0.0,
+        0.0,
+        1
+      ]
+    },
+    {
+      "name": "DC_GreenLens",
+      "textureSet": "",
+      "baseColorSrgb": [
+        0.029999999161809683,
+        0.2900000038414875,
+        0.12000000139546163,
+        1
+      ],
+      "metallic": 0.0,
+      "roughness": 0.25,
+      "normalScale": 0.45,
+      "emissionLinear": [
+        0.0,
+        0.0,
+        0.0,
+        1
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "02_Ramp",
+      "title": "上下坡道",
+      "modelPath": "Models/02_Ramp.fbx",
+      "meshCount": 25,
+      "objects": [
+        {
+          "objectName": "02_Ground",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            -9.0,
+            -26.0,
+            -0.23999999463558197,
+            9.0,
+            26.0,
+            0.0
+          ]
+        },
+        {
+          "objectName": "02_ContinuousRampRoad",
+          "materialNames": [
+            "DC_Asphalt"
+          ],
+          "role": "surface",
+          "bounds": [
+            -3.0,
+            -23.0,
+            -0.07999999821186066,
+            3.0,
+            23.0,
+            1.2200000286102295
+          ]
+        },
+        {
+          "objectName": "02_RampGuard_-1_0",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "barrier",
+          "bounds": [
+            -3.25,
+            -23.0,
+            0.004999999888241291,
+            -3.049999952316284,
+            -10.0,
+            0.3400000035762787
+          ]
+        },
+        {
+          "objectName": "02_RampGuard_-1_1",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "barrier",
+          "bounds": [
+            -3.25,
+            -10.0,
+            0.004999999888241291,
+            -3.049999952316284,
+            -2.0,
+            1.5399999618530273
+          ]
+        },
+        {
+          "objectName": "02_RampGuard_-1_2",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "barrier",
+          "bounds": [
+            -3.25,
+            -2.0,
+            1.2050000429153442,
+            -3.049999952316284,
+            2.0,
+            1.5399999618530273
+          ]
+        },
+        {
+          "objectName": "02_RampGuard_-1_3",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "barrier",
+          "bounds": [
+            -3.25,
+            2.0,
+            0.004999999888241291,
+            -3.049999952316284,
+            10.0,
+            1.5399999618530273
+          ]
+        },
+        {
+          "objectName": "02_RampGuard_-1_4",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "barrier",
+          "bounds": [
+            -3.25,
+            10.0,
+            0.004999999888241291,
+            -3.049999952316284,
+            23.0,
+            0.3400000035762787
+          ]
+        },
+        {
+          "objectName": "02_RampGuard_1_0",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "barrier",
+          "bounds": [
+            3.049999952316284,
+            -23.0,
+            0.004999999888241291,
+            3.25,
+            -10.0,
+            0.3400000035762787
+          ]
+        },
+        {
+          "objectName": "02_RampGuard_1_1",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "barrier",
+          "bounds": [
+            3.049999952316284,
+            -10.0,
+            0.004999999888241291,
+            3.25,
+            -2.0,
+            1.5399999618530273
+          ]
+        },
+        {
+          "objectName": "02_RampGuard_1_2",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "barrier",
+          "bounds": [
+            3.049999952316284,
+            -2.0,
+            1.2050000429153442,
+            3.25,
+            2.0,
+            1.5399999618530273
+          ]
+        },
+        {
+          "objectName": "02_RampGuard_1_3",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "barrier",
+          "bounds": [
+            3.049999952316284,
+            2.0,
+            0.004999999888241291,
+            3.25,
+            10.0,
+            1.5399999618530273
+          ]
+        },
+        {
+          "objectName": "02_RampGuard_1_4",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "barrier",
+          "bounds": [
+            3.049999952316284,
+            10.0,
+            0.004999999888241291,
+            3.25,
+            23.0,
+            0.3400000035762787
+          ]
+        },
+        {
+          "objectName": "02_Sign_坡道警示_立柱",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -4.311115741729736,
+            -11.004228591918945,
+            0.0,
+            -4.231200695037842,
+            -10.924314498901367,
+            1.899999976158142
+          ]
+        },
+        {
+          "objectName": "02_Sign_坡道警示_三角框",
+          "materialNames": [
+            "DC_RedEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -4.682471752166748,
+            -11.079684257507324,
+            1.4800000190734863,
+            -3.85984468460083,
+            -10.848858833312988,
+            2.319999933242798
+          ]
+        },
+        {
+          "objectName": "02_Sign_坡道警示_三角心",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "prop",
+          "bounds": [
+            -4.566222667694092,
+            -11.051840782165527,
+            1.5999999046325684,
+            -3.9760935306549072,
+            -10.876702308654785,
+            2.200000047683716
+          ]
+        },
+        {
+          "objectName": "02_TitlePoleLeft",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -6.84499979019165,
+            -21.045000076293945,
+            0.0,
+            -6.755000114440918,
+            -20.954999923706055,
+            2.200000047683716
+          ]
+        },
+        {
+          "objectName": "02_TitlePoleRight",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -3.244999885559082,
+            -21.045000076293945,
+            0.0,
+            -3.1549999713897705,
+            -20.954999923706055,
+            2.200000047683716
+          ]
+        },
+        {
+          "objectName": "02_TitleBoard",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "prop",
+          "bounds": [
+            -7.199999809265137,
+            -21.045000076293945,
+            1.725000023841858,
+            -2.799999952316284,
+            -20.954999923706055,
+            2.4749999046325684
+          ]
+        },
+        {
+          "objectName": "02_TitleText",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "label",
+          "bounds": [
+            -5.373001575469971,
+            -21.051498413085938,
+            2.026367425918579,
+            -4.6241936683654785,
+            -21.048500061035156,
+            2.158064365386963
+          ]
+        },
+        {
+          "objectName": "02_Ramp_StopBoundary_-6",
+          "materialNames": [
+            "DC_YellowPipe"
+          ],
+          "role": "marking",
+          "bounds": [
+            -2.799999952316284,
+            -6.074999809265137,
+            0.6097500324249268,
+            2.799999952316284,
+            -5.925000190734863,
+            0.6442499756813049
+          ]
+        },
+        {
+          "objectName": "02_Ramp_StopBoundary_-4",
+          "materialNames": [
+            "DC_YellowPipe"
+          ],
+          "role": "marking",
+          "bounds": [
+            -2.799999952316284,
+            -4.074999809265137,
+            0.9097500443458557,
+            2.799999952316284,
+            -3.924999952316284,
+            0.9442500472068787
+          ]
+        },
+        {
+          "objectName": "02_GuideArrow_Spawn",
+          "materialNames": [
+            "DC_GuideBlue"
+          ],
+          "role": "guide",
+          "bounds": [
+            -0.44999998807907104,
+            -18.5,
+            0.03199999779462814,
+            0.44999998807907104,
+            -17.200000762939453,
+            0.03199999779462814
+          ]
+        },
+        {
+          "objectName": "02_GuideArrow_Entry",
+          "materialNames": [
+            "DC_GuideBlue"
+          ],
+          "role": "guide",
+          "bounds": [
+            -0.44999998807907104,
+            -11.5,
+            0.03199999779462814,
+            0.44999998807907104,
+            -10.199999809265137,
+            0.03199999779462814
+          ]
+        },
+        {
+          "objectName": "02_GuideArrow_Finish",
+          "materialNames": [
+            "DC_GuideOrange"
+          ],
+          "role": "guide",
+          "bounds": [
+            -0.44999998807907104,
+            11.5,
+            0.03199999779462814,
+            0.44999998807907104,
+            12.800000190734863,
+            0.03199999779462814
+          ]
+        },
+        {
+          "objectName": "02_GuideArrow_Exit",
+          "materialNames": [
+            "DC_GuideGreen"
+          ],
+          "role": "guide",
+          "bounds": [
+            -0.44999998807907104,
+            18.5,
+            0.03199999779462814,
+            0.44999998807907104,
+            19.799999237060547,
+            0.03199999779462814
+          ]
+        }
+      ],
+      "markers": [
+        {
+          "name": "Spawn",
+          "objectName": "02_Spawn",
+          "facingName": "02_SpawnFacing",
+          "position": [
+            0,
+            -18,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "Entry",
+          "objectName": "02_Entry",
+          "facingName": "02_EntryFacing",
+          "position": [
+            0,
+            -11,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "StopZone",
+          "objectName": "02_StopZone",
+          "facingName": "02_StopZoneFacing",
+          "position": [
+            0,
+            -5,
+            0.77
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "Finish",
+          "objectName": "02_Finish",
+          "facingName": "02_FinishFacing",
+          "position": [
+            0,
+            12,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "Exit",
+          "objectName": "02_Exit",
+          "facingName": "02_ExitFacing",
+          "position": [
+            0,
+            19,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "settings": {
+        "slopeRiseM": 1.2,
+        "slopeRunM": 8,
+        "stopRangeY": [
+          -6,
+          -4
+        ],
+        "designDimensions": "prototype"
+      },
+      "bounds": [
+        -9.0,
+        -26.0,
+        -0.23999999463558197,
+        9.0,
+        26.0,
+        2.4749999046325684
+      ]
+    },
+    {
+      "id": "03_SCurve",
+      "title": "曲線進退",
+      "modelPath": "Models/03_SCurve.fbx",
+      "meshCount": 20,
+      "objects": [
+        {
+          "objectName": "03_Ground",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            -14.0,
+            -29.0,
+            -0.23999999463558197,
+            14.0,
+            19.0,
+            0.0
+          ]
+        },
+        {
+          "objectName": "03_SCurveRoad",
+          "materialNames": [
+            "DC_Asphalt"
+          ],
+          "role": "surface",
+          "bounds": [
+            -6.7500104904174805,
+            -10.75,
+            0.014998451806604862,
+            6.7499895095825195,
+            10.75,
+            0.015001954510807991
+          ]
+        },
+        {
+          "objectName": "03_SCurveTestPipe",
+          "materialNames": [
+            "DC_YellowPipe"
+          ],
+          "role": "sensor",
+          "bounds": [
+            -6.820010185241699,
+            -10.649999618530273,
+            -0.03500153496861458,
+            6.819989204406738,
+            10.649999618530273,
+            0.10500194132328033
+          ]
+        },
+        {
+          "objectName": "03_ApproachRoad",
+          "materialNames": [
+            "DC_Asphalt"
+          ],
+          "role": "surface",
+          "bounds": [
+            1.7499895095825195,
+            -26.0,
+            0.0,
+            7.7499895095825195,
+            -10.74899959564209,
+            0.019999999552965164
+          ]
+        },
+        {
+          "objectName": "03_ForwardStopPad",
+          "materialNames": [
+            "DC_Asphalt"
+          ],
+          "role": "surface",
+          "bounds": [
+            -6.2500104904174805,
+            10.74899959564209,
+            0.0,
+            -3.2500104904174805,
+            14.75,
+            0.019999999552965164
+          ]
+        },
+        {
+          "objectName": "03_RaisedIsland_00",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            -11.0,
+            -22.0,
+            0.0,
+            11.0,
+            16.0,
+            0.17000000178813934
+          ]
+        },
+        {
+          "objectName": "03_Sign_曲線進退S型_立柱",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            6.109989643096924,
+            0.20999985933303833,
+            0.16999995708465576,
+            6.1899895668029785,
+            0.29000014066696167,
+            1.96999990940094
+          ]
+        },
+        {
+          "objectName": "03_Sign_曲線進退S型_圓盤",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "prop",
+          "bounds": [
+            5.799989700317383,
+            0.23499996960163116,
+            1.619999885559082,
+            6.4999895095825195,
+            0.26500001549720764,
+            2.319999933242798
+          ]
+        },
+        {
+          "objectName": "03_Sign_曲線進退S型_紅框",
+          "materialNames": [
+            "DC_RedEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            5.829989433288574,
+            0.23399996757507324,
+            1.6499998569488525,
+            6.469989776611328,
+            0.26600003242492676,
+            2.2899999618530273
+          ]
+        },
+        {
+          "objectName": "03_Sign_曲線進退S型_扣分板",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "prop",
+          "bounds": [
+            5.8749895095825195,
+            0.23499998450279236,
+            1.3799999952316284,
+            6.424989700317383,
+            0.26500001549720764,
+            1.659999966621399
+          ]
+        },
+        {
+          "objectName": "03_TitlePoleLeft",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -9.845000267028809,
+            -24.045000076293945,
+            0.0,
+            -9.755000114440918,
+            -23.954999923706055,
+            2.200000047683716
+          ]
+        },
+        {
+          "objectName": "03_TitlePoleRight",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -6.244999885559082,
+            -24.045000076293945,
+            0.0,
+            -6.15500020980835,
+            -23.954999923706055,
+            2.200000047683716
+          ]
+        },
+        {
+          "objectName": "03_TitleBoard",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "prop",
+          "bounds": [
+            -10.199999809265137,
+            -24.045000076293945,
+            1.725000023841858,
+            -5.800000190734863,
+            -23.954999923706055,
+            2.4749999046325684
+          ]
+        },
+        {
+          "objectName": "03_TitleText",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "label",
+          "bounds": [
+            -8.373001098632812,
+            -24.051498413085938,
+            2.0262269973754883,
+            -7.6241936683654785,
+            -24.048500061035156,
+            2.1582045555114746
+          ]
+        },
+        {
+          "objectName": "03_SCurve_ForwardStopLine",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -6.100010395050049,
+            13.425000190734863,
+            0.023000000044703484,
+            -3.400010585784912,
+            13.675000190734863,
+            0.028999999165534973
+          ]
+        },
+        {
+          "objectName": "03_SCurve_ReverseFinishLine",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            1.9499895572662354,
+            -12.875,
+            0.023000000044703484,
+            7.549989700317383,
+            -12.625,
+            0.028999999165534973
+          ]
+        },
+        {
+          "objectName": "03_GuideArrow_Spawn",
+          "materialNames": [
+            "DC_GuideBlue"
+          ],
+          "role": "guide",
+          "bounds": [
+            4.299989700317383,
+            -23.5,
+            0.03199999779462814,
+            5.199989318847656,
+            -22.200000762939453,
+            0.03199999779462814
+          ]
+        },
+        {
+          "objectName": "03_GuideArrow_Entry",
+          "materialNames": [
+            "DC_GuideBlue"
+          ],
+          "role": "guide",
+          "bounds": [
+            4.299989700317383,
+            -12.25,
+            0.03199999779462814,
+            5.199989318847656,
+            -10.949999809265137,
+            0.03199999779462814
+          ]
+        },
+        {
+          "objectName": "03_GuideArrow_Finish",
+          "materialNames": [
+            "DC_GuideOrange"
+          ],
+          "role": "guide",
+          "bounds": [
+            4.299989700317383,
+            -14.550000190734863,
+            0.03199999779462814,
+            5.199989318847656,
+            -13.25,
+            0.03199999779462814
+          ]
+        },
+        {
+          "objectName": "03_GuideArrow_Exit",
+          "materialNames": [
+            "DC_GuideGreen"
+          ],
+          "role": "guide",
+          "bounds": [
+            4.299989700317383,
+            -24.299999237060547,
+            0.03199999779462814,
+            5.199989318847656,
+            -23.0,
+            0.03199999779462814
+          ]
+        }
+      ],
+      "markers": [
+        {
+          "name": "Spawn",
+          "objectName": "03_Spawn",
+          "facingName": "03_SpawnFacing",
+          "position": [
+            4.7499895095825195,
+            -23,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "Entry",
+          "objectName": "03_Entry",
+          "facingName": "03_EntryFacing",
+          "position": [
+            4.7499895095825195,
+            -11.75,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "ForwardStop",
+          "objectName": "03_ForwardStop",
+          "facingName": "03_ForwardStopFacing",
+          "position": [
+            -4.7500104904174805,
+            12.75,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "ReverseFinish",
+          "objectName": "03_ReverseFinish",
+          "facingName": "03_ReverseFinishFacing",
+          "position": [
+            4.7499895095825195,
+            -13.75,
+            0.02
+          ],
+          "forward": [
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "name": "Finish",
+          "objectName": "03_Finish",
+          "facingName": "03_FinishFacing",
+          "position": [
+            4.7499895095825195,
+            -13.75,
+            0.02
+          ],
+          "forward": [
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "name": "Exit",
+          "objectName": "03_Exit",
+          "facingName": "03_ExitFacing",
+          "position": [
+            4.7499895095825195,
+            -23.5,
+            0.02
+          ],
+          "forward": [
+            0,
+            -1,
+            0
+          ]
+        }
+      ],
+      "settings": {
+        "forwardAndReverse": true,
+        "entryCenterX": 4.7499895095825195,
+        "farEndCenterX": -4.7500104904174805
+      },
+      "bounds": [
+        -14.0,
+        -29.0,
+        -0.23999999463558197,
+        14.0,
+        19.0,
+        2.4749999046325684
+      ]
+    },
+    {
+      "id": "04_ReverseParking",
+      "title": "倒車入庫",
+      "modelPath": "Models/04_ReverseParking.fbx",
+      "meshCount": 21,
+      "objects": [
+        {
+          "objectName": "04_Ground",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            -18.0,
+            -10.0,
+            -0.23999999463558197,
+            18.0,
+            13.0,
+            0.0
+          ]
+        },
+        {
+          "objectName": "04_ApproachRoad",
+          "materialNames": [
+            "DC_Asphalt"
+          ],
+          "role": "surface",
+          "bounds": [
+            -16.0,
+            -6.0,
+            0.0,
+            16.0,
+            0.0,
+            0.019999999552965164
+          ]
+        },
+        {
+          "objectName": "04_ParkingBay",
+          "materialNames": [
+            "DC_Asphalt"
+          ],
+          "role": "surface",
+          "bounds": [
+            -1.9000000953674316,
+            0.0,
+            -5.21540641784668e-07,
+            1.9000000953674316,
+            6.399999618530273,
+            0.03000052087008953
+          ]
+        },
+        {
+          "objectName": "04_TestPipe_Entry",
+          "materialNames": [
+            "DC_YellowPipe"
+          ],
+          "role": "sensor",
+          "bounds": [
+            -1.899999976158142,
+            0.0,
+            0.029999999329447746,
+            1.899999976158142,
+            0.20000000298023224,
+            0.03999999910593033
+          ]
+        },
+        {
+          "objectName": "04_TestPipe_Back",
+          "materialNames": [
+            "DC_YellowPipe"
+          ],
+          "role": "sensor",
+          "bounds": [
+            -1.899999976158142,
+            6.199999809265137,
+            0.029999999329447746,
+            1.899999976158142,
+            6.400000095367432,
+            0.03999999910593033
+          ]
+        },
+        {
+          "objectName": "04_TestPipe_Left",
+          "materialNames": [
+            "DC_YellowPipe"
+          ],
+          "role": "sensor",
+          "bounds": [
+            -1.899999976158142,
+            0.20000000298023224,
+            0.029999999329447746,
+            -1.7000000476837158,
+            6.199999809265137,
+            0.03999999910593033
+          ]
+        },
+        {
+          "objectName": "04_TestPipe_Right",
+          "materialNames": [
+            "DC_YellowPipe"
+          ],
+          "role": "sensor",
+          "bounds": [
+            1.7000000476837158,
+            0.20000000298023224,
+            0.029999999329447746,
+            1.899999976158142,
+            6.199999809265137,
+            0.03999999910593033
+          ]
+        },
+        {
+          "objectName": "04_RaisedIsland_00",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            -13.0,
+            0.10000000149011612,
+            0.0,
+            13.0,
+            11.0,
+            0.17000000178813934
+          ]
+        },
+        {
+          "objectName": "04_Sign_倒車入庫_立柱",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -2.5399999618530273,
+            4.659999847412109,
+            0.16999995708465576,
+            -2.4600000381469727,
+            4.739999771118164,
+            1.96999990940094
+          ]
+        },
+        {
+          "objectName": "04_Sign_倒車入庫_圓盤",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "prop",
+          "bounds": [
+            -2.8499999046325684,
+            4.684999942779541,
+            1.619999885559082,
+            -2.1500000953674316,
+            4.714999675750732,
+            2.319999933242798
+          ]
+        },
+        {
+          "objectName": "04_Sign_倒車入庫_紅框",
+          "materialNames": [
+            "DC_RedEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -2.819999933242798,
+            4.684000015258789,
+            1.6499998569488525,
+            -2.180000066757202,
+            4.715999603271484,
+            2.2899999618530273
+          ]
+        },
+        {
+          "objectName": "04_Sign_倒車入庫_扣分板",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "prop",
+          "bounds": [
+            -2.7750000953674316,
+            4.684999942779541,
+            1.3799999952316284,
+            -2.2249999046325684,
+            4.714999675750732,
+            1.659999966621399
+          ]
+        },
+        {
+          "objectName": "04_TitlePoleLeft",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -13.845000267028809,
+            -8.045000076293945,
+            0.0,
+            -13.755000114440918,
+            -7.954999923706055,
+            2.200000047683716
+          ]
+        },
+        {
+          "objectName": "04_TitlePoleRight",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -10.244999885559082,
+            -8.045000076293945,
+            0.0,
+            -10.154999732971191,
+            -7.954999923706055,
+            2.200000047683716
+          ]
+        },
+        {
+          "objectName": "04_TitleBoard",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "prop",
+          "bounds": [
+            -14.199999809265137,
+            -8.045000076293945,
+            1.725000023841858,
+            -9.800000190734863,
+            -7.954999923706055,
+            2.4749999046325684
+          ]
+        },
+        {
+          "objectName": "04_TitleText",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "label",
+          "bounds": [
+            -12.373001098632812,
+            -8.05150032043457,
+            2.0260868072509766,
+            -11.625876426696777,
+            -8.048500061035156,
+            2.158064365386963
+          ]
+        },
+        {
+          "objectName": "04_ApproachAlignmentLine",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -5.125,
+            -4.349999904632568,
+            0.023000000044703484,
+            -4.875,
+            -1.649999976158142,
+            0.028999999165534973
+          ]
+        },
+        {
+          "objectName": "04_GuideArrow_Spawn",
+          "materialNames": [
+            "DC_GuideBlue"
+          ],
+          "role": "guide",
+          "bounds": [
+            11.199999809265137,
+            -3.450000047683716,
+            0.03199999779462814,
+            12.5,
+            -2.549999952316284,
+            0.03199999779462814
+          ]
+        },
+        {
+          "objectName": "04_GuideArrow_Entry",
+          "materialNames": [
+            "DC_GuideBlue"
+          ],
+          "role": "guide",
+          "bounds": [
+            6.199999809265137,
+            -3.450000047683716,
+            0.03199999779462814,
+            7.5,
+            -2.549999952316284,
+            0.03199999779462814
+          ]
+        },
+        {
+          "objectName": "04_GuideArrow_Finish",
+          "materialNames": [
+            "DC_GuideOrange"
+          ],
+          "role": "guide",
+          "bounds": [
+            -0.44999998807907104,
+            2.4000000953674316,
+            0.041999999433755875,
+            0.44999998807907104,
+            3.700000047683716,
+            0.041999999433755875
+          ]
+        },
+        {
+          "objectName": "04_GuideArrow_Exit",
+          "materialNames": [
+            "DC_GuideGreen"
+          ],
+          "role": "guide",
+          "bounds": [
+            -12.800000190734863,
+            -3.450000047683716,
+            0.03199999779462814,
+            -11.5,
+            -2.549999952316284,
+            0.03199999779462814
+          ]
+        }
+      ],
+      "markers": [
+        {
+          "name": "Spawn",
+          "objectName": "04_Spawn",
+          "facingName": "04_SpawnFacing",
+          "position": [
+            12,
+            -3,
+            0.02
+          ],
+          "forward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Entry",
+          "objectName": "04_Entry",
+          "facingName": "04_EntryFacing",
+          "position": [
+            7,
+            -3,
+            0.02
+          ],
+          "forward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Alignment",
+          "objectName": "04_Alignment",
+          "facingName": "04_AlignmentFacing",
+          "position": [
+            -5,
+            -3,
+            0.02
+          ],
+          "forward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Finish",
+          "objectName": "04_Finish",
+          "facingName": "04_FinishFacing",
+          "position": [
+            0,
+            3.2,
+            0.03
+          ],
+          "forward": [
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "name": "Exit",
+          "objectName": "04_Exit",
+          "facingName": "04_ExitFacing",
+          "position": [
+            -12,
+            -3,
+            0.02
+          ],
+          "forward": [
+            -1,
+            0,
+            0
+          ]
+        }
+      ],
+      "settings": {
+        "bayDimensionsM": [
+          3.8,
+          6.4
+        ],
+        "tubeWidthM": 0.2,
+        "entryEdgeIsPhaseDependent": true
+      },
+      "bounds": [
+        -18.0,
+        -10.0,
+        -0.23999999463558197,
+        18.0,
+        13.0,
+        2.4749999046325684
+      ]
+    },
+    {
+      "id": "05_ParallelParking",
+      "title": "平行路邊停車",
+      "modelPath": "Models/05_ParallelParking.fbx",
+      "meshCount": 22,
+      "objects": [
+        {
+          "objectName": "05_Ground",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            -18.0,
+            -10.0,
+            -0.23999999463558197,
+            18.0,
+            13.0,
+            0.0
+          ]
+        },
+        {
+          "objectName": "05_ApproachRoad",
+          "materialNames": [
+            "DC_Asphalt"
+          ],
+          "role": "surface",
+          "bounds": [
+            -16.0,
+            -6.0,
+            0.0,
+            16.0,
+            0.0,
+            0.019999999552965164
+          ]
+        },
+        {
+          "objectName": "05_ParkingBay",
+          "materialNames": [
+            "DC_Asphalt"
+          ],
+          "role": "surface",
+          "bounds": [
+            -3.1999998092651367,
+            0.09999990463256836,
+            -3.0919909477233887e-07,
+            3.1999998092651367,
+            3.9000000953674316,
+            0.03000030852854252
+          ]
+        },
+        {
+          "objectName": "05_TestPipe_Entry",
+          "materialNames": [
+            "DC_YellowPipe"
+          ],
+          "role": "sensor",
+          "bounds": [
+            -3.200000047683716,
+            0.10000000149011612,
+            0.029999999329447746,
+            3.200000047683716,
+            0.30000001192092896,
+            0.03999999910593033
+          ]
+        },
+        {
+          "objectName": "05_TestPipe_Back",
+          "materialNames": [
+            "DC_YellowPipe"
+          ],
+          "role": "sensor",
+          "bounds": [
+            -3.200000047683716,
+            3.700000047683716,
+            0.029999999329447746,
+            3.200000047683716,
+            3.9000000953674316,
+            0.03999999910593033
+          ]
+        },
+        {
+          "objectName": "05_TestPipe_Left",
+          "materialNames": [
+            "DC_YellowPipe"
+          ],
+          "role": "sensor",
+          "bounds": [
+            -3.200000047683716,
+            0.30000001192092896,
+            0.029999999329447746,
+            -3.0,
+            3.700000047683716,
+            0.03999999910593033
+          ]
+        },
+        {
+          "objectName": "05_TestPipe_Right",
+          "materialNames": [
+            "DC_YellowPipe"
+          ],
+          "role": "sensor",
+          "bounds": [
+            3.0,
+            0.30000001192092896,
+            0.029999999329447746,
+            3.200000047683716,
+            3.700000047683716,
+            0.03999999910593033
+          ]
+        },
+        {
+          "objectName": "05_BayEntryApron",
+          "materialNames": [
+            "DC_Asphalt"
+          ],
+          "role": "surface",
+          "bounds": [
+            -3.299999952316284,
+            0.0,
+            0.0,
+            3.299999952316284,
+            0.10000000149011612,
+            0.019999999552965164
+          ]
+        },
+        {
+          "objectName": "05_RaisedIsland_00",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            -13.0,
+            0.10000000149011612,
+            0.0,
+            13.0,
+            11.0,
+            0.17000000178813934
+          ]
+        },
+        {
+          "objectName": "05_Sign_平行停車_立柱",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -2.5399999618530273,
+            4.688844680786133,
+            0.16999995708465576,
+            -2.4600000381469727,
+            4.7688446044921875,
+            1.96999990940094
+          ]
+        },
+        {
+          "objectName": "05_Sign_平行停車_圓盤",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "prop",
+          "bounds": [
+            -2.8499999046325684,
+            4.7138447761535645,
+            1.619999885559082,
+            -2.1500000953674316,
+            4.743844509124756,
+            2.319999933242798
+          ]
+        },
+        {
+          "objectName": "05_Sign_平行停車_紅框",
+          "materialNames": [
+            "DC_RedEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -2.819999933242798,
+            4.7128448486328125,
+            1.6499998569488525,
+            -2.180000066757202,
+            4.744844436645508,
+            2.2899999618530273
+          ]
+        },
+        {
+          "objectName": "05_Sign_平行停車_扣分板",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "prop",
+          "bounds": [
+            -2.7750000953674316,
+            4.7138447761535645,
+            1.3799999952316284,
+            -2.2249999046325684,
+            4.743844509124756,
+            1.659999966621399
+          ]
+        },
+        {
+          "objectName": "05_TitlePoleLeft",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -13.845000267028809,
+            -8.045000076293945,
+            0.0,
+            -13.755000114440918,
+            -7.954999923706055,
+            2.200000047683716
+          ]
+        },
+        {
+          "objectName": "05_TitlePoleRight",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -10.244999885559082,
+            -8.045000076293945,
+            0.0,
+            -10.154999732971191,
+            -7.954999923706055,
+            2.200000047683716
+          ]
+        },
+        {
+          "objectName": "05_TitleBoard",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "prop",
+          "bounds": [
+            -14.199999809265137,
+            -8.045000076293945,
+            1.725000023841858,
+            -9.800000190734863,
+            -7.954999923706055,
+            2.4749999046325684
+          ]
+        },
+        {
+          "objectName": "05_TitleText",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "label",
+          "bounds": [
+            -12.513254165649414,
+            -8.05150032043457,
+            2.0260868072509766,
+            -11.48632526397705,
+            -8.048500061035156,
+            2.158064365386963
+          ]
+        },
+        {
+          "objectName": "05_ApproachAlignmentLine",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -5.125,
+            -4.349999904632568,
+            0.023000000044703484,
+            -4.875,
+            -1.649999976158142,
+            0.028999999165534973
+          ]
+        },
+        {
+          "objectName": "05_GuideArrow_Spawn",
+          "materialNames": [
+            "DC_GuideBlue"
+          ],
+          "role": "guide",
+          "bounds": [
+            11.199999809265137,
+            -3.450000047683716,
+            0.03199999779462814,
+            12.5,
+            -2.549999952316284,
+            0.03199999779462814
+          ]
+        },
+        {
+          "objectName": "05_GuideArrow_Entry",
+          "materialNames": [
+            "DC_GuideBlue"
+          ],
+          "role": "guide",
+          "bounds": [
+            6.199999809265137,
+            -3.450000047683716,
+            0.03199999779462814,
+            7.5,
+            -2.549999952316284,
+            0.03199999779462814
+          ]
+        },
+        {
+          "objectName": "05_GuideArrow_Finish",
+          "materialNames": [
+            "DC_GuideOrange"
+          ],
+          "role": "guide",
+          "bounds": [
+            -0.800000011920929,
+            1.5499999523162842,
+            0.041999999433755875,
+            0.5,
+            2.450000047683716,
+            0.041999999433755875
+          ]
+        },
+        {
+          "objectName": "05_GuideArrow_Exit",
+          "materialNames": [
+            "DC_GuideGreen"
+          ],
+          "role": "guide",
+          "bounds": [
+            -12.800000190734863,
+            -3.450000047683716,
+            0.03199999779462814,
+            -11.5,
+            -2.549999952316284,
+            0.03199999779462814
+          ]
+        }
+      ],
+      "markers": [
+        {
+          "name": "Spawn",
+          "objectName": "05_Spawn",
+          "facingName": "05_SpawnFacing",
+          "position": [
+            12,
+            -3,
+            0.02
+          ],
+          "forward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Entry",
+          "objectName": "05_Entry",
+          "facingName": "05_EntryFacing",
+          "position": [
+            7,
+            -3,
+            0.02
+          ],
+          "forward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Alignment",
+          "objectName": "05_Alignment",
+          "facingName": "05_AlignmentFacing",
+          "position": [
+            -5,
+            -3,
+            0.02
+          ],
+          "forward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Finish",
+          "objectName": "05_Finish",
+          "facingName": "05_FinishFacing",
+          "position": [
+            0,
+            2,
+            0.03
+          ],
+          "forward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Exit",
+          "objectName": "05_Exit",
+          "facingName": "05_ExitFacing",
+          "position": [
+            -12,
+            -3,
+            0.02
+          ],
+          "forward": [
+            -1,
+            0,
+            0
+          ]
+        }
+      ],
+      "settings": {
+        "bayDimensionsM": [
+          6.4,
+          3.8
+        ],
+        "tubeWidthM": 0.2,
+        "entryEdgeIsPhaseDependent": true
+      },
+      "bounds": [
+        -18.0,
+        -10.0,
+        -0.23999999463558197,
+        18.0,
+        13.0,
+        2.4749999046325684
+      ]
+    },
+    {
+      "id": "06_Railway",
+      "title": "鐵路平交道",
+      "modelPath": "Models/06_Railway.fbx",
+      "meshCount": 96,
+      "objects": [
+        {
+          "objectName": "06_Ground",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            -11.0,
+            -28.0,
+            -0.23999999463558197,
+            11.0,
+            25.0,
+            0.0
+          ]
+        },
+        {
+          "objectName": "06_CrossingApproach",
+          "materialNames": [
+            "DC_Asphalt"
+          ],
+          "role": "surface",
+          "bounds": [
+            -3.0,
+            -25.0,
+            0.0,
+            3.0,
+            22.0,
+            0.019999999552965164
+          ]
+        },
+        {
+          "objectName": "06_FlushCrossingPaving",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            -3.0,
+            -1.100000023841858,
+            0.019500000402331352,
+            3.0,
+            1.100000023841858,
+            0.0215000007301569
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道號誌柱_節_0",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.754999876022339,
+            1.157613754272461,
+            0.0,
+            3.8450000286102295,
+            1.2476139068603516,
+            0.32499998807907104
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道號誌柱_節_1",
+          "materialNames": [
+            "DC_YellowEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.754999876022339,
+            1.157613754272461,
+            0.32499998807907104,
+            3.8450000286102295,
+            1.2476139068603516,
+            0.6499999761581421
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道號誌柱_節_2",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.754999876022339,
+            1.157613754272461,
+            0.6499999761581421,
+            3.8450000286102295,
+            1.2476139068603516,
+            0.9750000238418579
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道號誌柱_節_3",
+          "materialNames": [
+            "DC_YellowEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.754999876022339,
+            1.157613754272461,
+            0.9750000238418579,
+            3.8450000286102295,
+            1.2476139068603516,
+            1.3000000715255737
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道號誌柱_節_4",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.754999876022339,
+            1.157613754272461,
+            1.2999999523162842,
+            3.8450000286102295,
+            1.2476139068603516,
+            1.625
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道號誌柱_節_5",
+          "materialNames": [
+            "DC_YellowEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.754999876022339,
+            1.157613754272461,
+            1.6249998807907104,
+            3.8450000286102295,
+            1.2476139068603516,
+            1.9499999284744263
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道號誌柱_節_6",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.754999876022339,
+            1.157613754272461,
+            1.9499999284744263,
+            3.8450000286102295,
+            1.2476139068603516,
+            2.2749998569488525
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道號誌柱_節_7",
+          "materialNames": [
+            "DC_YellowEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.754999876022339,
+            1.157613754272461,
+            2.2750000953674316,
+            3.8450000286102295,
+            1.2476139068603516,
+            2.5999999046325684
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道_交叉板1",
+          "materialNames": [
+            "DC_YellowEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.4252333641052246,
+            1.187613844871521,
+            2.1252334117889404,
+            4.174766540527344,
+            1.2176138162612915,
+            2.8747665882110596
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道_交叉板2",
+          "materialNames": [
+            "DC_YellowEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.4252333641052246,
+            1.187613844871521,
+            2.1252334117889404,
+            4.174766540527344,
+            1.2176138162612915,
+            2.8747665882110596
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道_紅燈橫桿",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.450000047683716,
+            1.187613844871521,
+            2.130000114440918,
+            4.150000095367432,
+            1.2176138162612915,
+            2.1700000762939453
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道_左紅燈",
+          "materialNames": [
+            "DC_RedLens"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.4000000953674316,
+            1.1326146125793457,
+            2.0300002098083496,
+            3.6399998664855957,
+            1.172614574432373,
+            2.2699999809265137
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道_右紅燈",
+          "materialNames": [
+            "DC_RedLens"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.9600000381469727,
+            1.1326146125793457,
+            2.0300002098083496,
+            4.199999809265137,
+            1.172614574432373,
+            2.2699999809265137
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道_說明立柱",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "prop",
+          "bounds": [
+            5.46999979019165,
+            1.1726137399673462,
+            0.0,
+            5.53000020980835,
+            1.2326139211654663,
+            1.399999976158142
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道_說明牌面",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "prop",
+          "bounds": [
+            5.324999809265137,
+            1.187613844871521,
+            1.225000023841858,
+            5.675000190734863,
+            1.2176138162612915,
+            1.5749999284744263
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道警示_柱_節_0",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.754999876022339,
+            -13.042387008666992,
+            -7.450580596923828e-09,
+            3.8450000286102295,
+            -12.952386856079102,
+            0.22499999403953552
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道警示_柱_節_1",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.754999876022339,
+            -13.042387008666992,
+            0.22499999403953552,
+            3.8450000286102295,
+            -12.952386856079102,
+            0.45000001788139343
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道警示_柱_節_2",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.754999876022339,
+            -13.042387008666992,
+            0.44999998807907104,
+            3.8450000286102295,
+            -12.952386856079102,
+            0.675000011920929
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道警示_柱_節_3",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.754999876022339,
+            -13.042387008666992,
+            0.6749999523162842,
+            3.8450000286102295,
+            -12.952386856079102,
+            0.8999999761581421
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道警示_柱_節_4",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.754999876022339,
+            -13.042387008666992,
+            0.9000000357627869,
+            3.8450000286102295,
+            -12.952386856079102,
+            1.125
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道警示_柱_節_5",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.754999876022339,
+            -13.042387008666992,
+            1.125,
+            3.8450000286102295,
+            -12.952386856079102,
+            1.3499999046325684
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道警示_柱_節_6",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.754999876022339,
+            -13.042387008666992,
+            1.350000023841858,
+            3.8450000286102295,
+            -12.952386856079102,
+            1.5749999284744263
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道警示_柱_節_7",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.754999876022339,
+            -13.042387008666992,
+            1.5750000476837158,
+            3.8450000286102295,
+            -12.952386856079102,
+            1.7999999523162842
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道警示_三角紅框",
+          "materialNames": [
+            "DC_RedEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.3999998569488525,
+            -13.0123872756958,
+            1.4499999284744263,
+            4.199999809265137,
+            -12.982386589050293,
+            2.25
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道警示_三角白心",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.5199999809265137,
+            -13.013386726379395,
+            1.5699999332427979,
+            4.079999923706055,
+            -12.9813871383667,
+            2.129999876022339
+          ]
+        },
+        {
+          "objectName": "06_Sign_平交道警示_附牌",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.625,
+            -13.0123872756958,
+            1.1500000953674316,
+            3.9749999046325684,
+            -12.982386589050293,
+            1.5499999523162842
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_00",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            -9.680000305175781,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            -9.520000457763672,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_01",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            -8.880000114440918,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            -8.720000267028809,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_02",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            -8.079999923706055,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            -7.920000076293945,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_03",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            -7.28000020980835,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            -7.119999885559082,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_04",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            -6.480000019073486,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            -6.320000171661377,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_05",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            -5.679999828338623,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            -5.519999980926514,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_06",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            -4.880000114440918,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            -4.71999979019165,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_07",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            -4.079999923706055,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            -3.9200000762939453,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_08",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            -3.2799999713897705,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            -3.119999885559082,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_09",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            -2.4800000190734863,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            -2.319999933242798,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_10",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            -1.6799999475479126,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            -1.5199999809265137,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_11",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            -0.8799999952316284,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            -0.7200000286102295,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_12",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            -0.07999999821186066,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            0.07999999821186066,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_13",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            0.7200000286102295,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            0.8799999952316284,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_14",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            1.5199999809265137,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            1.6799999475479126,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_15",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            2.319999933242798,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            2.4800000190734863,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_16",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.119999885559082,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            3.2799999713897705,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_17",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.9200000762939453,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            4.079999923706055,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_18",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            4.71999979019165,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            4.880000114440918,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_19",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            5.519999980926514,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            5.679999828338623,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_20",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            6.320000171661377,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            6.480000019073486,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_21",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            7.119999885559082,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            7.28000020980835,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_22",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            7.920000076293945,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            8.079999923706055,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Sleeper_23",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            8.720000267028809,
+            -1.0499999523162842,
+            -0.03500000014901161,
+            8.880000114440918,
+            1.0499999523162842,
+            0.014999999664723873
+          ]
+        },
+        {
+          "objectName": "06_Rail_-0.72",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -9.5,
+            -0.7549999952316284,
+            -0.04500000178813934,
+            9.5,
+            -0.6850000023841858,
+            0.02500000037252903
+          ]
+        },
+        {
+          "objectName": "06_Rail_0.72",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -9.5,
+            0.6850000023841858,
+            -0.04500000178813934,
+            9.5,
+            0.7549999952316284,
+            0.02500000037252903
+          ]
+        },
+        {
+          "objectName": "06_NearGate_Base",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "barrier",
+          "bounds": [
+            3.3299999237060547,
+            -2.1700000762939453,
+            0.0,
+            3.6700000762939453,
+            -1.8300000429153442,
+            0.800000011920929
+          ]
+        },
+        {
+          "objectName": "06_NearGate_Arm",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "movingBarrier",
+          "bounds": [
+            2.3593685626983643,
+            -2.049999952316284,
+            0.9887128472328186,
+            3.5640125274658203,
+            -1.9500000476837158,
+            7.117094993591309
+          ]
+        },
+        {
+          "objectName": "06_NearGate_Stripe_00",
+          "materialNames": [
+            "DC_RedEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.4719789028167725,
+            -2.052500009536743,
+            1.1787045001983643,
+            3.5463099479675293,
+            -1.9474999904632568,
+            1.5353189706802368
+          ]
+        },
+        {
+          "objectName": "06_NearGate_Stripe_01",
+          "materialNames": [
+            "DC_RedEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.341742753982544,
+            -2.052500009536743,
+            1.9173102378845215,
+            3.416073799133301,
+            -1.9474999904632568,
+            2.2739248275756836
+          ]
+        },
+        {
+          "objectName": "06_NearGate_Stripe_02",
+          "materialNames": [
+            "DC_RedEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.2115066051483154,
+            -2.052500009536743,
+            2.6559159755706787,
+            3.2858376502990723,
+            -1.9474999904632568,
+            3.012530565261841
+          ]
+        },
+        {
+          "objectName": "06_NearGate_Stripe_03",
+          "materialNames": [
+            "DC_RedEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.081270456314087,
+            -2.052500009536743,
+            3.394521951675415,
+            3.1556015014648438,
+            -1.9474999904632568,
+            3.751136541366577
+          ]
+        },
+        {
+          "objectName": "06_NearGate_Stripe_04",
+          "materialNames": [
+            "DC_RedEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            2.9510343074798584,
+            -2.052500009536743,
+            4.133127689361572,
+            3.0253653526306152,
+            -1.9474999904632568,
+            4.489742279052734
+          ]
+        },
+        {
+          "objectName": "06_NearGate_Stripe_05",
+          "materialNames": [
+            "DC_RedEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            2.82079815864563,
+            -2.052500009536743,
+            4.871733665466309,
+            2.8951292037963867,
+            -1.9474999904632568,
+            5.228348255157471
+          ]
+        },
+        {
+          "objectName": "06_NearGate_Stripe_06",
+          "materialNames": [
+            "DC_RedEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            2.6905620098114014,
+            -2.052500009536743,
+            5.610339164733887,
+            2.764893054962158,
+            -1.9474999904632568,
+            5.966954231262207
+          ]
+        },
+        {
+          "objectName": "06_NearGate_Stripe_07",
+          "materialNames": [
+            "DC_RedEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            2.5603256225585938,
+            -2.052500009536743,
+            6.348945140838623,
+            2.6346569061279297,
+            -1.9474999904632568,
+            6.705559730529785
+          ]
+        },
+        {
+          "objectName": "06_FarGate_Base",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "barrier",
+          "bounds": [
+            -3.6700000762939453,
+            1.8300000429153442,
+            0.0,
+            -3.3299999237060547,
+            2.1700000762939453,
+            0.800000011920929
+          ]
+        },
+        {
+          "objectName": "06_FarGate_Arm",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "movingBarrier",
+          "bounds": [
+            -3.5640125274658203,
+            1.9500000476837158,
+            0.9887128472328186,
+            -2.3593685626983643,
+            2.0500001907348633,
+            7.117094993591309
+          ]
+        },
+        {
+          "objectName": "06_FarGate_Stripe_00",
+          "materialNames": [
+            "DC_RedEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -3.5463099479675293,
+            1.9474999904632568,
+            1.1787045001983643,
+            -3.4719789028167725,
+            2.052500009536743,
+            1.5353189706802368
+          ]
+        },
+        {
+          "objectName": "06_FarGate_Stripe_01",
+          "materialNames": [
+            "DC_RedEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -3.416073799133301,
+            1.9474999904632568,
+            1.9173102378845215,
+            -3.341742753982544,
+            2.052500009536743,
+            2.2739248275756836
+          ]
+        },
+        {
+          "objectName": "06_FarGate_Stripe_02",
+          "materialNames": [
+            "DC_RedEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -3.2858376502990723,
+            1.9474999904632568,
+            2.6559159755706787,
+            -3.2115066051483154,
+            2.052500009536743,
+            3.012530565261841
+          ]
+        },
+        {
+          "objectName": "06_FarGate_Stripe_03",
+          "materialNames": [
+            "DC_RedEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -3.1556015014648438,
+            1.9474999904632568,
+            3.394521951675415,
+            -3.081270456314087,
+            2.052500009536743,
+            3.751136541366577
+          ]
+        },
+        {
+          "objectName": "06_FarGate_Stripe_04",
+          "materialNames": [
+            "DC_RedEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -3.0253653526306152,
+            1.9474999904632568,
+            4.133127689361572,
+            -2.9510343074798584,
+            2.052500009536743,
+            4.489742279052734
+          ]
+        },
+        {
+          "objectName": "06_FarGate_Stripe_05",
+          "materialNames": [
+            "DC_RedEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -2.8951292037963867,
+            1.9475001096725464,
+            4.871733665466309,
+            -2.82079815864563,
+            2.052500009536743,
+            5.228348255157471
+          ]
+        },
+        {
+          "objectName": "06_FarGate_Stripe_06",
+          "materialNames": [
+            "DC_RedEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -2.764893054962158,
+            1.9475001096725464,
+            5.610339164733887,
+            -2.6905620098114014,
+            2.052500009536743,
+            5.966954231262207
+          ]
+        },
+        {
+          "objectName": "06_FarGate_Stripe_07",
+          "materialNames": [
+            "DC_RedEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -2.6346569061279297,
+            1.9475001096725464,
+            6.348945140838623,
+            -2.5603256225585938,
+            2.052500009536743,
+            6.705559730529785
+          ]
+        },
+        {
+          "objectName": "06_TitlePoleLeft",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -8.345000267028809,
+            -23.045000076293945,
+            0.0,
+            -8.255000114440918,
+            -22.954999923706055,
+            2.200000047683716
+          ]
+        },
+        {
+          "objectName": "06_TitlePoleRight",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -4.744999885559082,
+            -23.045000076293945,
+            0.0,
+            -4.65500020980835,
+            -22.954999923706055,
+            2.200000047683716
+          ]
+        },
+        {
+          "objectName": "06_TitleBoard",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "prop",
+          "bounds": [
+            -8.699999809265137,
+            -23.045000076293945,
+            1.725000023841858,
+            -4.300000190734863,
+            -22.954999923706055,
+            2.4749999046325684
+          ]
+        },
+        {
+          "objectName": "06_TitleText",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "label",
+          "bounds": [
+            -6.943127632141113,
+            -23.051498413085938,
+            2.025946617126465,
+            -6.054067134857178,
+            -23.048500061035156,
+            2.1582045555114746
+          ]
+        },
+        {
+          "objectName": "06_Railway_StopLine",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -2.75,
+            -4.125,
+            0.023000000044703484,
+            2.75,
+            -3.875,
+            0.028999999165534973
+          ]
+        },
+        {
+          "objectName": "06_LaneDash_000",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            -23.75,
+            0.023499999195337296,
+            0.05000000074505806,
+            -22.25,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "06_LaneDash_030",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            -20.75,
+            0.023499999195337296,
+            0.05000000074505806,
+            -19.25,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "06_LaneDash_060",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            -17.75,
+            0.023499999195337296,
+            0.05000000074505806,
+            -16.25,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "06_LaneDash_090",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            -14.75,
+            0.023499999195337296,
+            0.05000000074505806,
+            -13.25,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "06_LaneDash_120",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            -11.75,
+            0.023499999195337296,
+            0.05000000074505806,
+            -10.25,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "06_LaneDash_150",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            -8.75,
+            0.023499999195337296,
+            0.05000000074505806,
+            -7.25,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "06_LaneDash_000.001",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            4.25,
+            0.023499999195337296,
+            0.05000000074505806,
+            5.75,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "06_LaneDash_030.001",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            7.25,
+            0.023499999195337296,
+            0.05000000074505806,
+            8.75,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "06_LaneDash_060.001",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            10.25,
+            0.023499999195337296,
+            0.05000000074505806,
+            11.75,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "06_LaneDash_090.001",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            13.25,
+            0.023499999195337296,
+            0.05000000074505806,
+            14.75,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "06_LaneDash_120.001",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            16.25,
+            0.023499999195337296,
+            0.05000000074505806,
+            17.75,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "06_LaneDash_150.001",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            19.5,
+            0.023499999195337296,
+            0.05000000074505806,
+            20.5,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "06_GuideArrow_Spawn",
+          "materialNames": [
+            "DC_GuideBlue"
+          ],
+          "role": "guide",
+          "bounds": [
+            1.0499999523162842,
+            -21.5,
+            0.03199999779462814,
+            1.9500000476837158,
+            -20.200000762939453,
+            0.03199999779462814
+          ]
+        },
+        {
+          "objectName": "06_GuideArrow_Entry",
+          "materialNames": [
+            "DC_GuideBlue"
+          ],
+          "role": "guide",
+          "bounds": [
+            1.0499999523162842,
+            -15.5,
+            0.03199999779462814,
+            1.9500000476837158,
+            -14.199999809265137,
+            0.03199999779462814
+          ]
+        },
+        {
+          "objectName": "06_GuideArrow_Finish",
+          "materialNames": [
+            "DC_GuideOrange"
+          ],
+          "role": "guide",
+          "bounds": [
+            1.0499999523162842,
+            4.5,
+            0.03199999779462814,
+            1.9500000476837158,
+            5.800000190734863,
+            0.03199999779462814
+          ]
+        },
+        {
+          "objectName": "06_GuideArrow_Exit",
+          "materialNames": [
+            "DC_GuideGreen"
+          ],
+          "role": "guide",
+          "bounds": [
+            1.0499999523162842,
+            17.5,
+            0.03199999779462814,
+            1.9500000476837158,
+            18.799999237060547,
+            0.03199999779462814
+          ]
+        }
+      ],
+      "markers": [
+        {
+          "name": "NearGateClosedReference",
+          "objectName": "06_NearGateClosedReference",
+          "facingName": "06_NearGateClosedReferenceFacing",
+          "position": [
+            3.5,
+            -2,
+            1.0
+          ],
+          "forward": [
+            -1.0,
+            -0.0,
+            0
+          ]
+        },
+        {
+          "name": "FarGateClosedReference",
+          "objectName": "06_FarGateClosedReference",
+          "facingName": "06_FarGateClosedReferenceFacing",
+          "position": [
+            -3.5,
+            2,
+            1.0
+          ],
+          "forward": [
+            1.0,
+            -1.2246467991473532e-16,
+            0
+          ]
+        },
+        {
+          "name": "Spawn",
+          "objectName": "06_Spawn",
+          "facingName": "06_SpawnFacing",
+          "position": [
+            1.5,
+            -21,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "Entry",
+          "objectName": "06_Entry",
+          "facingName": "06_EntryFacing",
+          "position": [
+            1.5,
+            -15,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "StopLine",
+          "objectName": "06_StopLine",
+          "facingName": "06_StopLineFacing",
+          "position": [
+            1.5,
+            -4,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "Finish",
+          "objectName": "06_Finish",
+          "facingName": "06_FinishFacing",
+          "position": [
+            1.5,
+            5,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "Exit",
+          "objectName": "06_Exit",
+          "facingName": "06_ExitFacing",
+          "position": [
+            1.5,
+            18,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "settings": {
+        "gateDefaultDegrees": 80,
+        "trackSurfaceFlush": true
+      },
+      "bounds": [
+        -11.0,
+        -28.0,
+        -0.23999999463558197,
+        11.0,
+        25.0,
+        7.117094993591309
+      ]
+    },
+    {
+      "id": "07_Pedestrian",
+      "title": "斑馬線停讓",
+      "modelPath": "Models/07_Pedestrian.fbx",
+      "meshCount": 56,
+      "objects": [
+        {
+          "objectName": "07_Ground",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            -10.0,
+            -27.0,
+            -0.23999999463558197,
+            10.0,
+            26.0,
+            0.0
+          ]
+        },
+        {
+          "objectName": "07_PedestrianApproach",
+          "materialNames": [
+            "DC_Asphalt"
+          ],
+          "role": "surface",
+          "bounds": [
+            -3.0,
+            -24.0,
+            0.0,
+            3.0,
+            23.0,
+            0.019999999552965164
+          ]
+        },
+        {
+          "objectName": "07_Sidewalk_-1_-23",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            -7.5,
+            -23.0,
+            0.0,
+            -3.0999999046325684,
+            -2.0,
+            0.17000000178813934
+          ]
+        },
+        {
+          "objectName": "07_Sidewalk_-1_2",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            -7.5,
+            2.0,
+            0.0,
+            -3.0999999046325684,
+            23.0,
+            0.17000000178813934
+          ]
+        },
+        {
+          "objectName": "07_DroppedCurb_-1",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            -4.800000190734863,
+            -2.0,
+            0.0,
+            -3.049999952316284,
+            2.0,
+            0.17000000178813934
+          ]
+        },
+        {
+          "objectName": "07_Sidewalk_1_-23",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            3.0999999046325684,
+            -23.0,
+            0.0,
+            7.5,
+            -2.0,
+            0.17000000178813934
+          ]
+        },
+        {
+          "objectName": "07_Sidewalk_1_2",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            3.0999999046325684,
+            2.0,
+            0.0,
+            7.5,
+            23.0,
+            0.17000000178813934
+          ]
+        },
+        {
+          "objectName": "07_DroppedCurb_1",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            3.049999952316284,
+            -2.0,
+            0.0,
+            4.800000190734863,
+            2.0,
+            0.17000000178813934
+          ]
+        },
+        {
+          "objectName": "07_Sign_行人穿越_柱_節_0",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.9554738998413086,
+            -9.042387008666992,
+            -7.450580596923828e-09,
+            4.045474052429199,
+            -8.952386856079102,
+            0.22499999403953552
+          ]
+        },
+        {
+          "objectName": "07_Sign_行人穿越_柱_節_1",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.9554738998413086,
+            -9.042387008666992,
+            0.22499999403953552,
+            4.045474052429199,
+            -8.952386856079102,
+            0.45000001788139343
+          ]
+        },
+        {
+          "objectName": "07_Sign_行人穿越_柱_節_2",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.9554738998413086,
+            -9.042387008666992,
+            0.44999998807907104,
+            4.045474052429199,
+            -8.952386856079102,
+            0.675000011920929
+          ]
+        },
+        {
+          "objectName": "07_Sign_行人穿越_柱_節_3",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.9554738998413086,
+            -9.042387008666992,
+            0.6749999523162842,
+            4.045474052429199,
+            -8.952386856079102,
+            0.8999999761581421
+          ]
+        },
+        {
+          "objectName": "07_Sign_行人穿越_柱_節_4",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.9554738998413086,
+            -9.042387008666992,
+            0.9000000357627869,
+            4.045474052429199,
+            -8.952386856079102,
+            1.125
+          ]
+        },
+        {
+          "objectName": "07_Sign_行人穿越_柱_節_5",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.9554738998413086,
+            -9.042387008666992,
+            1.125,
+            4.045474052429199,
+            -8.952386856079102,
+            1.3499999046325684
+          ]
+        },
+        {
+          "objectName": "07_Sign_行人穿越_柱_節_6",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.9554738998413086,
+            -9.042387008666992,
+            1.350000023841858,
+            4.045474052429199,
+            -8.952386856079102,
+            1.5749999284744263
+          ]
+        },
+        {
+          "objectName": "07_Sign_行人穿越_柱_節_7",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.9554738998413086,
+            -9.042387008666992,
+            1.5750000476837158,
+            4.045474052429199,
+            -8.952386856079102,
+            1.7999999523162842
+          ]
+        },
+        {
+          "objectName": "07_Sign_行人穿越_三角紅框",
+          "materialNames": [
+            "DC_RedEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.6004738807678223,
+            -9.0123872756958,
+            1.4499999284744263,
+            4.4004740715026855,
+            -8.982386589050293,
+            2.25
+          ]
+        },
+        {
+          "objectName": "07_Sign_行人穿越_三角白心",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.7204740047454834,
+            -9.013386726379395,
+            1.5699999332427979,
+            4.2804741859436035,
+            -8.9813871383667,
+            2.129999876022339
+          ]
+        },
+        {
+          "objectName": "07_Sign_行人穿越_附牌",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.8254740238189697,
+            -9.0123872756958,
+            1.1500000953674316,
+            4.175474166870117,
+            -8.982386589050293,
+            1.5499999523162842
+          ]
+        },
+        {
+          "objectName": "07_PersonBody",
+          "materialNames": [
+            "DC_GuideBlue"
+          ],
+          "role": "pedestrian",
+          "bounds": [
+            -5.210000038146973,
+            -0.12999999523162842,
+            0.9000000357627869,
+            -4.789999961853027,
+            0.12999999523162842,
+            1.4799998998641968
+          ]
+        },
+        {
+          "objectName": "07_PersonHead",
+          "materialNames": [
+            "DC_HumanSkin"
+          ],
+          "role": "pedestrian",
+          "bounds": [
+            -5.130000114440918,
+            -0.12999999523162842,
+            1.559999942779541,
+            -4.869999885559082,
+            0.12999999523162842,
+            1.8399999141693115
+          ]
+        },
+        {
+          "objectName": "07_PersonLeg_-1",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "pedestrian",
+          "bounds": [
+            -5.190000057220459,
+            -0.09000000357627869,
+            0.17000000178813934,
+            -5.03000020980835,
+            0.09000000357627869,
+            0.8700000047683716
+          ]
+        },
+        {
+          "objectName": "07_PersonArm_-1",
+          "materialNames": [
+            "DC_GuideBlue"
+          ],
+          "role": "pedestrian",
+          "bounds": [
+            -5.355000019073486,
+            -0.07999999821186066,
+            0.8700000047683716,
+            -5.224999904632568,
+            0.07999999821186066,
+            1.4299999475479126
+          ]
+        },
+        {
+          "objectName": "07_PersonShoe_-1",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "pedestrian",
+          "bounds": [
+            -5.199999809265137,
+            -0.1850000023841858,
+            0.17000000178813934,
+            -5.019999980926514,
+            0.11500000208616257,
+            0.28999999165534973
+          ]
+        },
+        {
+          "objectName": "07_PersonLeg_1",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "pedestrian",
+          "bounds": [
+            -4.96999979019165,
+            -0.09000000357627869,
+            0.17000000178813934,
+            -4.809999942779541,
+            0.09000000357627869,
+            0.8700000047683716
+          ]
+        },
+        {
+          "objectName": "07_PersonArm_1",
+          "materialNames": [
+            "DC_GuideBlue"
+          ],
+          "role": "pedestrian",
+          "bounds": [
+            -4.775000095367432,
+            -0.07999999821186066,
+            0.8700000047683716,
+            -4.644999980926514,
+            0.07999999821186066,
+            1.4299999475479126
+          ]
+        },
+        {
+          "objectName": "07_PersonShoe_1",
+          "materialNames": [
+            "DC_BlackRubber"
+          ],
+          "role": "pedestrian",
+          "bounds": [
+            -4.980000019073486,
+            -0.1850000023841858,
+            0.17000000178813934,
+            -4.800000190734863,
+            0.11500000208616257,
+            0.28999999165534973
+          ]
+        },
+        {
+          "objectName": "07_TitlePoleLeft",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -7.84499979019165,
+            -22.045000076293945,
+            0.0,
+            -7.755000114440918,
+            -21.954999923706055,
+            2.200000047683716
+          ]
+        },
+        {
+          "objectName": "07_TitlePoleRight",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -4.244999885559082,
+            -22.045000076293945,
+            0.0,
+            -4.15500020980835,
+            -21.954999923706055,
+            2.200000047683716
+          ]
+        },
+        {
+          "objectName": "07_TitleBoard",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "prop",
+          "bounds": [
+            -8.199999809265137,
+            -22.045000076293945,
+            1.725000023841858,
+            -3.799999952316284,
+            -21.954999923706055,
+            2.4749999046325684
+          ]
+        },
+        {
+          "objectName": "07_TitleText",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "label",
+          "bounds": [
+            -6.443127632141113,
+            -22.051498413085938,
+            2.025806427001953,
+            -5.553506374359131,
+            -22.048500061035156,
+            2.1582045555114746
+          ]
+        },
+        {
+          "objectName": "07_ZebraStripe_00",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -2.8399999141693115,
+            -1.100000023841858,
+            0.023000000044703484,
+            -2.4100000858306885,
+            1.100000023841858,
+            0.028999999165534973
+          ]
+        },
+        {
+          "objectName": "07_ZebraStripe_01",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -2.0899999141693115,
+            -1.100000023841858,
+            0.023000000044703484,
+            -1.659999966621399,
+            1.100000023841858,
+            0.028999999165534973
+          ]
+        },
+        {
+          "objectName": "07_ZebraStripe_02",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -1.340000033378601,
+            -1.100000023841858,
+            0.023000000044703484,
+            -0.9100000262260437,
+            1.100000023841858,
+            0.028999999165534973
+          ]
+        },
+        {
+          "objectName": "07_ZebraStripe_03",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.5899999737739563,
+            -1.100000023841858,
+            0.023000000044703484,
+            -0.1599999964237213,
+            1.100000023841858,
+            0.028999999165534973
+          ]
+        },
+        {
+          "objectName": "07_ZebraStripe_04",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            0.1599999964237213,
+            -1.100000023841858,
+            0.023000000044703484,
+            0.5899999737739563,
+            1.100000023841858,
+            0.028999999165534973
+          ]
+        },
+        {
+          "objectName": "07_ZebraStripe_05",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            0.9100000262260437,
+            -1.100000023841858,
+            0.023000000044703484,
+            1.340000033378601,
+            1.100000023841858,
+            0.028999999165534973
+          ]
+        },
+        {
+          "objectName": "07_ZebraStripe_06",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            1.659999966621399,
+            -1.100000023841858,
+            0.023000000044703484,
+            2.0899999141693115,
+            1.100000023841858,
+            0.028999999165534973
+          ]
+        },
+        {
+          "objectName": "07_ZebraStripe_07",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            2.4100000858306885,
+            -1.100000023841858,
+            0.023000000044703484,
+            2.8399999141693115,
+            1.100000023841858,
+            0.028999999165534973
+          ]
+        },
+        {
+          "objectName": "07_Pedestrian_StopLine",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            0.15000000596046448,
+            -4.125,
+            0.023000000044703484,
+            2.8499999046325684,
+            -3.875,
+            0.028999999165534973
+          ]
+        },
+        {
+          "objectName": "07_LaneDash_000",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            -23.75,
+            0.023499999195337296,
+            0.05000000074505806,
+            -22.25,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "07_LaneDash_030",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            -20.75,
+            0.023499999195337296,
+            0.05000000074505806,
+            -19.25,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "07_LaneDash_060",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            -17.75,
+            0.023499999195337296,
+            0.05000000074505806,
+            -16.25,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "07_LaneDash_090",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            -14.75,
+            0.023499999195337296,
+            0.05000000074505806,
+            -13.25,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "07_LaneDash_120",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            -11.75,
+            0.023499999195337296,
+            0.05000000074505806,
+            -10.25,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "07_LaneDash_150",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            -8.75,
+            0.023499999195337296,
+            0.05000000074505806,
+            -7.25,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "07_LaneDash_000.001",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            4.25,
+            0.023499999195337296,
+            0.05000000074505806,
+            5.75,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "07_LaneDash_030.001",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            7.25,
+            0.023499999195337296,
+            0.05000000074505806,
+            8.75,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "07_LaneDash_060.001",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            10.25,
+            0.023499999195337296,
+            0.05000000074505806,
+            11.75,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "07_LaneDash_090.001",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            13.25,
+            0.023499999195337296,
+            0.05000000074505806,
+            14.75,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "07_LaneDash_120.001",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            16.25,
+            0.023499999195337296,
+            0.05000000074505806,
+            17.75,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "07_LaneDash_150.001",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            19.5,
+            0.023499999195337296,
+            0.05000000074505806,
+            20.5,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "07_GuideArrow_Spawn",
+          "materialNames": [
+            "DC_GuideBlue"
+          ],
+          "role": "guide",
+          "bounds": [
+            1.0499999523162842,
+            -19.5,
+            0.03199999779462814,
+            1.9500000476837158,
+            -18.200000762939453,
+            0.03199999779462814
+          ]
+        },
+        {
+          "objectName": "07_GuideArrow_Entry",
+          "materialNames": [
+            "DC_GuideBlue"
+          ],
+          "role": "guide",
+          "bounds": [
+            1.0499999523162842,
+            -11.5,
+            0.03199999779462814,
+            1.9500000476837158,
+            -10.199999809265137,
+            0.03199999779462814
+          ]
+        },
+        {
+          "objectName": "07_GuideArrow_Finish",
+          "materialNames": [
+            "DC_GuideOrange"
+          ],
+          "role": "guide",
+          "bounds": [
+            1.0499999523162842,
+            4.5,
+            0.03199999779462814,
+            1.9500000476837158,
+            5.800000190734863,
+            0.03199999779462814
+          ]
+        },
+        {
+          "objectName": "07_GuideArrow_Exit",
+          "materialNames": [
+            "DC_GuideGreen"
+          ],
+          "role": "guide",
+          "bounds": [
+            1.0499999523162842,
+            17.5,
+            0.03199999779462814,
+            1.9500000476837158,
+            18.799999237060547,
+            0.03199999779462814
+          ]
+        }
+      ],
+      "markers": [
+        {
+          "name": "PedestrianPath_00",
+          "objectName": "07_PedestrianPath_00",
+          "facingName": "07_PedestrianPath_00Facing",
+          "position": [
+            -5,
+            0,
+            0.17
+          ],
+          "forward": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "PedestrianPath_01",
+          "objectName": "07_PedestrianPath_01",
+          "facingName": "07_PedestrianPath_01Facing",
+          "position": [
+            -2.8,
+            0,
+            0.02
+          ],
+          "forward": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "PedestrianPath_02",
+          "objectName": "07_PedestrianPath_02",
+          "facingName": "07_PedestrianPath_02Facing",
+          "position": [
+            2.8,
+            0,
+            0.02
+          ],
+          "forward": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "PedestrianPath_03",
+          "objectName": "07_PedestrianPath_03",
+          "facingName": "07_PedestrianPath_03Facing",
+          "position": [
+            5,
+            0,
+            0.17
+          ],
+          "forward": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Spawn",
+          "objectName": "07_Spawn",
+          "facingName": "07_SpawnFacing",
+          "position": [
+            1.5,
+            -19,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "Entry",
+          "objectName": "07_Entry",
+          "facingName": "07_EntryFacing",
+          "position": [
+            1.5,
+            -11,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "StopLine",
+          "objectName": "07_StopLine",
+          "facingName": "07_StopLineFacing",
+          "position": [
+            1.5,
+            -4,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "Finish",
+          "objectName": "07_Finish",
+          "facingName": "07_FinishFacing",
+          "position": [
+            1.5,
+            5,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "Exit",
+          "objectName": "07_Exit",
+          "facingName": "07_ExitFacing",
+          "position": [
+            1.5,
+            18,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "settings": {
+        "pedestrian": "separate simple placeholder; animation to be added",
+        "pathPoints": 4
+      },
+      "bounds": [
+        -10.0,
+        -27.0,
+        -0.23999999463558197,
+        10.0,
+        26.0,
+        2.4749999046325684
+      ]
+    },
+    {
+      "id": "08_Intersection",
+      "title": "交岔路口",
+      "modelPath": "Models/08_Intersection.fbx",
+      "meshCount": 76,
+      "objects": [
+        {
+          "objectName": "08_Ground",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            -28.0,
+            -28.0,
+            -0.23999999463558197,
+            28.0,
+            42.0,
+            0.0
+          ]
+        },
+        {
+          "objectName": "08_JunctionRoad",
+          "materialNames": [
+            "DC_Asphalt"
+          ],
+          "role": "surface",
+          "bounds": [
+            -24.0,
+            -25.0,
+            -0.019999999552965164,
+            24.0,
+            39.0,
+            0.019999999552965164
+          ]
+        },
+        {
+          "objectName": "08_JunctionIsland_00",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            -13.0,
+            -13.0,
+            0.0,
+            -3.200000047683716,
+            -3.200000047683716,
+            0.17000000178813934
+          ]
+        },
+        {
+          "objectName": "08_JunctionIsland_01",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            3.200000047683716,
+            -13.0,
+            0.0,
+            13.0,
+            -3.200000047683716,
+            0.17000000178813934
+          ]
+        },
+        {
+          "objectName": "08_JunctionIsland_02",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            -13.0,
+            3.200000047683716,
+            0.0,
+            -3.200000047683716,
+            13.0,
+            0.17000000178813934
+          ]
+        },
+        {
+          "objectName": "08_JunctionIsland_03",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            3.200000047683716,
+            3.200000047683716,
+            0.0,
+            13.0,
+            13.0,
+            0.17000000178813934
+          ]
+        },
+        {
+          "objectName": "08_JunctionIsland_04",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            -10.0,
+            16.0,
+            0.0,
+            -3.200000047683716,
+            36.0,
+            0.17000000178813934
+          ]
+        },
+        {
+          "objectName": "08_JunctionIsland_05",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            3.200000047683716,
+            25.200000762939453,
+            0.0,
+            13.0,
+            36.0,
+            0.17000000178813934
+          ]
+        },
+        {
+          "objectName": "08_JunctionIsland_06",
+          "materialNames": [
+            "DC_Concrete"
+          ],
+          "role": "surface",
+          "bounds": [
+            3.200000047683716,
+            13.0,
+            0.0,
+            13.0,
+            18.799999237060547,
+            0.17000000178813934
+          ]
+        },
+        {
+          "objectName": "08_Signal_0_Prop_紅綠燈_L型立柱",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.5442137718200684,
+            3.940711259841919,
+            0.16999995708465576,
+            3.6642136573791504,
+            4.060711860656738,
+            3.7699999809265137
+          ]
+        },
+        {
+          "objectName": "08_Signal_0_Prop_紅綠燈_橫向臂",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            1.404211401939392,
+            3.940711498260498,
+            3.7099997997283936,
+            3.6042113304138184,
+            4.06071138381958,
+            3.830000162124634
+          ]
+        },
+        {
+          "objectName": "08_Signal_0_Prop_紅綠燈_綠色外框燈箱",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "prop",
+          "bounds": [
+            0.7292110323905945,
+            3.8607113361358643,
+            3.5399999618530273,
+            2.0792109966278076,
+            4.140711307525635,
+            4.0
+          ]
+        },
+        {
+          "objectName": "08_Signal_0_Prop_紅綠燈_鏡面_紅燈",
+          "materialNames": [
+            "DC_RedLens"
+          ],
+          "role": "prop",
+          "bounds": [
+            1.674214482307434,
+            3.835711717605591,
+            3.6399998664855957,
+            1.934214472770691,
+            3.8657119274139404,
+            3.9000000953674316
+          ]
+        },
+        {
+          "objectName": "08_Signal_0_Prop_紅綠燈_遮光罩_紅燈",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "prop",
+          "bounds": [
+            1.6542145013809204,
+            3.7671115398406982,
+            3.6599998474121094,
+            1.9542144536972046,
+            3.8343117237091064,
+            3.9600000381469727
+          ]
+        },
+        {
+          "objectName": "08_Signal_0_Prop_紅綠燈_鏡面_黃燈",
+          "materialNames": [
+            "DC_YellowLens"
+          ],
+          "role": "prop",
+          "bounds": [
+            1.274211049079895,
+            3.835711717605591,
+            3.6399998664855957,
+            1.5342110395431519,
+            3.8657119274139404,
+            3.9000000953674316
+          ]
+        },
+        {
+          "objectName": "08_Signal_0_Prop_紅綠燈_遮光罩_黃燈",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "prop",
+          "bounds": [
+            1.2542110681533813,
+            3.7671115398406982,
+            3.6599998474121094,
+            1.5542110204696655,
+            3.8343117237091064,
+            3.9600000381469727
+          ]
+        },
+        {
+          "objectName": "08_Signal_0_Prop_紅綠燈_鏡面_綠燈",
+          "materialNames": [
+            "DC_GreenLens"
+          ],
+          "role": "prop",
+          "bounds": [
+            0.8742114305496216,
+            3.835711717605591,
+            3.6399998664855957,
+            1.1342114210128784,
+            3.8657119274139404,
+            3.9000000953674316
+          ]
+        },
+        {
+          "objectName": "08_Signal_0_Prop_紅綠燈_遮光罩_綠燈",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "prop",
+          "bounds": [
+            0.8542114496231079,
+            3.7671115398406982,
+            3.6599998474121094,
+            1.154211401939392,
+            3.8343117237091064,
+            3.9600000381469727
+          ]
+        },
+        {
+          "objectName": "08_Signal_1_Prop_紅綠燈_L型立柱",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -4.060711860656738,
+            3.544213056564331,
+            0.16999995708465576,
+            -3.940711259841919,
+            3.664212942123413,
+            3.7699999809265137
+          ]
+        },
+        {
+          "objectName": "08_Signal_1_Prop_紅綠燈_橫向臂",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -4.06071138381958,
+            1.4042106866836548,
+            3.7099997997283936,
+            -3.940711259841919,
+            3.60421085357666,
+            3.830000162124634
+          ]
+        },
+        {
+          "objectName": "08_Signal_1_Prop_紅綠燈_綠色外框燈箱",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "prop",
+          "bounds": [
+            -4.140711307525635,
+            0.7292101979255676,
+            3.5399999618530273,
+            -3.8607113361358643,
+            2.0792102813720703,
+            4.0
+          ]
+        },
+        {
+          "objectName": "08_Signal_1_Prop_紅綠燈_鏡面_紅燈",
+          "materialNames": [
+            "DC_RedLens"
+          ],
+          "role": "prop",
+          "bounds": [
+            -3.8657119274139404,
+            1.6742136478424072,
+            3.6399998664855957,
+            -3.835711717605591,
+            1.934213638305664,
+            3.9000000953674316
+          ]
+        },
+        {
+          "objectName": "08_Signal_1_Prop_紅綠燈_遮光罩_紅燈",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "prop",
+          "bounds": [
+            -3.8343117237091064,
+            1.6542136669158936,
+            3.6599998474121094,
+            -3.7671115398406982,
+            1.9542136192321777,
+            3.9600000381469727
+          ]
+        },
+        {
+          "objectName": "08_Signal_1_Prop_紅綠燈_鏡面_黃燈",
+          "materialNames": [
+            "DC_YellowLens"
+          ],
+          "role": "prop",
+          "bounds": [
+            -3.8657121658325195,
+            1.2742102146148682,
+            3.6399998664855957,
+            -3.83571195602417,
+            1.534210205078125,
+            3.9000000953674316
+          ]
+        },
+        {
+          "objectName": "08_Signal_1_Prop_紅綠燈_遮光罩_黃燈",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "prop",
+          "bounds": [
+            -3.8343119621276855,
+            1.2542102336883545,
+            3.6599998474121094,
+            -3.7671117782592773,
+            1.5542101860046387,
+            3.9600000381469727
+          ]
+        },
+        {
+          "objectName": "08_Signal_1_Prop_紅綠燈_鏡面_綠燈",
+          "materialNames": [
+            "DC_GreenLens"
+          ],
+          "role": "prop",
+          "bounds": [
+            -3.8657121658325195,
+            0.8742105960845947,
+            3.6399998664855957,
+            -3.83571195602417,
+            1.1342105865478516,
+            3.9000000953674316
+          ]
+        },
+        {
+          "objectName": "08_Signal_1_Prop_紅綠燈_遮光罩_綠燈",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "prop",
+          "bounds": [
+            -3.8343119621276855,
+            0.854210615158081,
+            3.6599998474121094,
+            -3.7671117782592773,
+            1.1542105674743652,
+            3.9600000381469727
+          ]
+        },
+        {
+          "objectName": "08_Signal_2_Prop_紅綠燈_L型立柱",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -3.664212942123413,
+            -4.06071138381958,
+            0.16999995708465576,
+            -3.544213056564331,
+            -3.9407107830047607,
+            3.7699999809265137
+          ]
+        },
+        {
+          "objectName": "08_Signal_2_Prop_紅綠燈_橫向臂",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -3.60421085357666,
+            -4.06071138381958,
+            3.7099997997283936,
+            -1.4042106866836548,
+            -3.940711259841919,
+            3.830000162124634
+          ]
+        },
+        {
+          "objectName": "08_Signal_2_Prop_紅綠燈_綠色外框燈箱",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "prop",
+          "bounds": [
+            -2.0792105197906494,
+            -4.140711784362793,
+            3.5399999618530273,
+            -0.7292104363441467,
+            -3.8607113361358643,
+            4.0
+          ]
+        },
+        {
+          "objectName": "08_Signal_2_Prop_紅綠燈_鏡面_紅燈",
+          "materialNames": [
+            "DC_RedLens"
+          ],
+          "role": "prop",
+          "bounds": [
+            -1.9342138767242432,
+            -3.8657116889953613,
+            3.6399998664855957,
+            -1.6742138862609863,
+            -3.8357114791870117,
+            3.9000000953674316
+          ]
+        },
+        {
+          "objectName": "08_Signal_2_Prop_紅綠燈_遮光罩_紅燈",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "prop",
+          "bounds": [
+            -1.9542138576507568,
+            -3.8343114852905273,
+            3.6599998474121094,
+            -1.6542139053344727,
+            -3.767111301422119,
+            3.9600000381469727
+          ]
+        },
+        {
+          "objectName": "08_Signal_2_Prop_紅綠燈_鏡面_黃燈",
+          "materialNames": [
+            "DC_YellowLens"
+          ],
+          "role": "prop",
+          "bounds": [
+            -1.534210443496704,
+            -3.8657116889953613,
+            3.6399998664855957,
+            -1.2742104530334473,
+            -3.8357114791870117,
+            3.9000000953674316
+          ]
+        },
+        {
+          "objectName": "08_Signal_2_Prop_紅綠燈_遮光罩_黃燈",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "prop",
+          "bounds": [
+            -1.5542104244232178,
+            -3.8343114852905273,
+            3.6599998474121094,
+            -1.2542104721069336,
+            -3.767111301422119,
+            3.9600000381469727
+          ]
+        },
+        {
+          "objectName": "08_Signal_2_Prop_紅綠燈_鏡面_綠燈",
+          "materialNames": [
+            "DC_GreenLens"
+          ],
+          "role": "prop",
+          "bounds": [
+            -1.1342108249664307,
+            -3.8657119274139404,
+            3.6399998664855957,
+            -0.8742108345031738,
+            -3.835711717605591,
+            3.9000000953674316
+          ]
+        },
+        {
+          "objectName": "08_Signal_2_Prop_紅綠燈_遮光罩_綠燈",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "prop",
+          "bounds": [
+            -1.1542108058929443,
+            -3.8343117237091064,
+            3.6599998474121094,
+            -0.8542108535766602,
+            -3.7671115398406982,
+            3.9600000381469727
+          ]
+        },
+        {
+          "objectName": "08_Signal_3_Prop_紅綠燈_L型立柱",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.940711259841919,
+            -3.664212465286255,
+            0.16999995708465576,
+            4.060711860656738,
+            -3.544212579727173,
+            3.7699999809265137
+          ]
+        },
+        {
+          "objectName": "08_Signal_3_Prop_紅綠燈_橫向臂",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.940711498260498,
+            -3.604210376739502,
+            3.7099997997283936,
+            4.06071138381958,
+            -1.4042102098464966,
+            3.830000162124634
+          ]
+        },
+        {
+          "objectName": "08_Signal_3_Prop_紅綠燈_綠色外框燈箱",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.8607113361358643,
+            -2.079210042953491,
+            3.5399999618530273,
+            4.140711307525635,
+            -0.7292099595069885,
+            4.0
+          ]
+        },
+        {
+          "objectName": "08_Signal_3_Prop_紅綠燈_鏡面_紅燈",
+          "materialNames": [
+            "DC_RedLens"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.835711717605591,
+            -1.934213399887085,
+            3.6399998664855957,
+            3.8657119274139404,
+            -1.6742134094238281,
+            3.9000000953674316
+          ]
+        },
+        {
+          "objectName": "08_Signal_3_Prop_紅綠燈_遮光罩_紅燈",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.7671115398406982,
+            -1.9542133808135986,
+            3.6599998474121094,
+            3.8343117237091064,
+            -1.6542134284973145,
+            3.9600000381469727
+          ]
+        },
+        {
+          "objectName": "08_Signal_3_Prop_紅綠燈_鏡面_黃燈",
+          "materialNames": [
+            "DC_YellowLens"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.8357114791870117,
+            -1.534209966659546,
+            3.6399998664855957,
+            3.8657116889953613,
+            -1.274209976196289,
+            3.9000000953674316
+          ]
+        },
+        {
+          "objectName": "08_Signal_3_Prop_紅綠燈_遮光罩_黃燈",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.767111301422119,
+            -1.5542099475860596,
+            3.6599998474121094,
+            3.8343114852905273,
+            -1.2542099952697754,
+            3.9600000381469727
+          ]
+        },
+        {
+          "objectName": "08_Signal_3_Prop_紅綠燈_鏡面_綠燈",
+          "materialNames": [
+            "DC_GreenLens"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.8357114791870117,
+            -1.1342103481292725,
+            3.6399998664855957,
+            3.8657116889953613,
+            -0.8742103576660156,
+            3.9000000953674316
+          ]
+        },
+        {
+          "objectName": "08_Signal_3_Prop_紅綠燈_遮光罩_綠燈",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "prop",
+          "bounds": [
+            3.767111301422119,
+            -1.1542103290557861,
+            3.6599998474121094,
+            3.8343114852905273,
+            -0.854210376739502,
+            3.9600000381469727
+          ]
+        },
+        {
+          "objectName": "08_StopSignPost",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            5.659999847412109,
+            25.959999084472656,
+            0.17000000178813934,
+            5.739999771118164,
+            26.040000915527344,
+            2.2699999809265137
+          ]
+        },
+        {
+          "objectName": "08_StopSignPanel",
+          "materialNames": [
+            "DC_RedEnamel"
+          ],
+          "role": "prop",
+          "bounds": [
+            5.670000076293945,
+            25.649999618530273,
+            1.8700000047683716,
+            5.730000019073486,
+            26.350000381469727,
+            2.569999933242798
+          ]
+        },
+        {
+          "objectName": "08_StopSignText",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "label",
+          "bounds": [
+            5.733500003814697,
+            25.927692413330078,
+            2.1423914432525635,
+            5.736500263214111,
+            26.070098876953125,
+            2.2806732654571533
+          ]
+        },
+        {
+          "objectName": "08_TitlePoleLeft",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -21.844999313354492,
+            -20.045000076293945,
+            0.0,
+            -21.7549991607666,
+            -19.954999923706055,
+            2.200000047683716
+          ]
+        },
+        {
+          "objectName": "08_TitlePoleRight",
+          "materialNames": [
+            "DC_GalvanizedSteel"
+          ],
+          "role": "prop",
+          "bounds": [
+            -18.2450008392334,
+            -20.045000076293945,
+            0.0,
+            -18.155000686645508,
+            -19.954999923706055,
+            2.200000047683716
+          ]
+        },
+        {
+          "objectName": "08_TitleBoard",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "prop",
+          "bounds": [
+            -22.200000762939453,
+            -20.045000076293945,
+            1.725000023841858,
+            -17.799999237060547,
+            -19.954999923706055,
+            2.4749999046325684
+          ]
+        },
+        {
+          "objectName": "08_TitleText",
+          "materialNames": [
+            "DC_OffWhiteSign"
+          ],
+          "role": "label",
+          "bounds": [
+            -20.373001098632812,
+            -20.051498413085938,
+            2.025946617126465,
+            -19.635414123535156,
+            -20.048500061035156,
+            2.1582045555114746
+          ]
+        },
+        {
+          "objectName": "08_UnsignalTitle",
+          "materialNames": [
+            "DC_GreenSignalHousing"
+          ],
+          "role": "label",
+          "bounds": [
+            8.523089408874512,
+            26.89740562438965,
+            0.2485000044107437,
+            9.462061882019043,
+            27.079837799072266,
+            0.2515000104904175
+          ]
+        },
+        {
+          "objectName": "08_Signal_StopLine_-5",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            0.15000000596046448,
+            -5.125,
+            0.023000000044703484,
+            2.8499999046325684,
+            -4.875,
+            0.028999999165534973
+          ]
+        },
+        {
+          "objectName": "08_Signal_StopLine_5",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -2.8499999046325684,
+            4.875,
+            0.023000000044703484,
+            -0.15000000596046448,
+            5.125,
+            0.028999999165534973
+          ]
+        },
+        {
+          "objectName": "08_Signal_StopLineX_-5",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -5.125,
+            -2.8499999046325684,
+            0.023000000044703484,
+            -4.875,
+            -0.15000000596046448,
+            0.028999999165534973
+          ]
+        },
+        {
+          "objectName": "08_Signal_StopLineX_5",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            4.875,
+            0.15000000596046448,
+            0.023000000044703484,
+            5.125,
+            2.8499999046325684,
+            0.028999999165534973
+          ]
+        },
+        {
+          "objectName": "08_LaneDash_000",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            -24.75,
+            0.023499999195337296,
+            0.05000000074505806,
+            -23.25,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "08_LaneDash_030",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            -21.75,
+            0.023499999195337296,
+            0.05000000074505806,
+            -20.25,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "08_LaneDash_060",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            -18.75,
+            0.023499999195337296,
+            0.05000000074505806,
+            -17.25,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "08_LaneDash_090",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            -15.75,
+            0.023499999195337296,
+            0.05000000074505806,
+            -14.25,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "08_LaneDash_120",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            -12.75,
+            0.023499999195337296,
+            0.05000000074505806,
+            -11.25,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "08_LaneDash_150",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            -9.75,
+            0.023499999195337296,
+            0.05000000074505806,
+            -8.25,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "08_LaneDash_000.001",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            6.25,
+            0.023499999195337296,
+            0.05000000074505806,
+            7.75,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "08_LaneDash_030.001",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            9.25,
+            0.023499999195337296,
+            0.05000000074505806,
+            10.75,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "08_LaneDash_060.001",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            12.25,
+            0.023499999195337296,
+            0.05000000074505806,
+            13.75,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "08_LaneDash_090.001",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            15.5,
+            0.023499999195337296,
+            0.05000000074505806,
+            16.5,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "08_LaneDash_000.002",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            26.25,
+            0.023499999195337296,
+            0.05000000074505806,
+            27.75,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "08_LaneDash_030.002",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            29.25,
+            0.023499999195337296,
+            0.05000000074505806,
+            30.75,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "08_LaneDash_060.002",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            32.25,
+            0.023499999195337296,
+            0.05000000074505806,
+            33.75,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "08_LaneDash_090.002",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            -0.05000000074505806,
+            35.5,
+            0.023499999195337296,
+            0.05000000074505806,
+            36.5,
+            0.02850000001490116
+          ]
+        },
+        {
+          "objectName": "08_Unsignal_StopLine",
+          "materialNames": [
+            "DC_WhitePaint"
+          ],
+          "role": "marking",
+          "bounds": [
+            4.875,
+            22.149999618530273,
+            0.023000000044703484,
+            5.125,
+            24.850000381469727,
+            0.028999999165534973
+          ]
+        },
+        {
+          "objectName": "08_GuideArrow_Spawn",
+          "materialNames": [
+            "DC_GuideBlue"
+          ],
+          "role": "guide",
+          "bounds": [
+            1.0499999523162842,
+            -20.5,
+            0.03199999779462814,
+            1.9500000476837158,
+            -19.200000762939453,
+            0.03199999779462814
+          ]
+        },
+        {
+          "objectName": "08_GuideArrow_Entry",
+          "materialNames": [
+            "DC_GuideBlue"
+          ],
+          "role": "guide",
+          "bounds": [
+            1.0499999523162842,
+            -12.5,
+            0.03199999779462814,
+            1.9500000476837158,
+            -11.199999809265137,
+            0.03199999779462814
+          ]
+        },
+        {
+          "objectName": "08_GuideArrow_Finish",
+          "materialNames": [
+            "DC_GuideOrange"
+          ],
+          "role": "guide",
+          "bounds": [
+            1.0499999523162842,
+            8.5,
+            0.03199999779462814,
+            1.9500000476837158,
+            9.800000190734863,
+            0.03199999779462814
+          ]
+        },
+        {
+          "objectName": "08_GuideArrow_Exit",
+          "materialNames": [
+            "DC_GuideGreen"
+          ],
+          "role": "guide",
+          "bounds": [
+            1.0499999523162842,
+            14.5,
+            0.03199999779462814,
+            1.9500000476837158,
+            15.800000190734863,
+            0.03199999779462814
+          ]
+        }
+      ],
+      "markers": [
+        {
+          "name": "Spawn",
+          "objectName": "08_Spawn",
+          "facingName": "08_SpawnFacing",
+          "position": [
+            1.5,
+            -20,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "Entry",
+          "objectName": "08_Entry",
+          "facingName": "08_EntryFacing",
+          "position": [
+            1.5,
+            -12,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "StopLine",
+          "objectName": "08_StopLine",
+          "facingName": "08_StopLineFacing",
+          "position": [
+            1.5,
+            -5,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "Finish",
+          "objectName": "08_Finish",
+          "facingName": "08_FinishFacing",
+          "position": [
+            1.5,
+            9,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "Exit",
+          "objectName": "08_Exit",
+          "facingName": "08_ExitFacing",
+          "position": [
+            1.5,
+            15,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "LeftTurnExit",
+          "objectName": "08_LeftTurnExit",
+          "facingName": "08_LeftTurnExitFacing",
+          "position": [
+            -17,
+            1.5,
+            0.02
+          ],
+          "forward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "RightTurnExit",
+          "objectName": "08_RightTurnExit",
+          "facingName": "08_RightTurnExitFacing",
+          "position": [
+            17,
+            -1.5,
+            0.02
+          ],
+          "forward": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "UnsignalSpawn",
+          "objectName": "08_UnsignalSpawn",
+          "facingName": "08_UnsignalSpawnFacing",
+          "position": [
+            17,
+            23.5,
+            0.02
+          ],
+          "forward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "UnsignalEntry",
+          "objectName": "08_UnsignalEntry",
+          "facingName": "08_UnsignalEntryFacing",
+          "position": [
+            11,
+            23.5,
+            0.02
+          ],
+          "forward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "UnsignalStopLine",
+          "objectName": "08_UnsignalStopLine",
+          "facingName": "08_UnsignalStopLineFacing",
+          "position": [
+            5,
+            23.5,
+            0.02
+          ],
+          "forward": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "UnsignalFinish",
+          "objectName": "08_UnsignalFinish",
+          "facingName": "08_UnsignalFinishFacing",
+          "position": [
+            1.5,
+            29,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "UnsignalExit",
+          "objectName": "08_UnsignalExit",
+          "facingName": "08_UnsignalExitFacing",
+          "position": [
+            1.5,
+            35,
+            0.02
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "UnsignalLeftExit",
+          "objectName": "08_UnsignalLeftExit",
+          "facingName": "08_UnsignalLeftExitFacing",
+          "position": [
+            -1.5,
+            14,
+            0.02
+          ],
+          "forward": [
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "name": "TrafficSpawn_North",
+          "objectName": "08_TrafficSpawn_North",
+          "facingName": "08_TrafficSpawn_NorthFacing",
+          "position": [
+            -1.5,
+            36,
+            0.02
+          ],
+          "forward": [
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "name": "TrafficSpawn_West",
+          "objectName": "08_TrafficSpawn_West",
+          "facingName": "08_TrafficSpawn_WestFacing",
+          "position": [
+            -19,
+            -1.5,
+            0.02
+          ],
+          "forward": [
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "settings": {
+        "junctions": [
+          "signalized four-way",
+          "unsignalized T junction"
+        ],
+        "trafficAnimation": "to be connected in Unity"
+      },
+      "bounds": [
+        -28.0,
+        -28.0,
+        -0.23999999463558197,
+        28.0,
+        42.0,
+        4.0
+      ]
+    }
+  ]
+}

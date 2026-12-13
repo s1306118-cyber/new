@@ -1,0 +1,1654 @@
+{
+  "id": "ExamCourse",
+  "title": "V8 完整考場",
+  "modelPath": "Models/ExamCourseV8.fbx",
+  "meshCount": 207,
+  "objects": [
+    {
+      "objectName": "Line_01_前方感應壓管",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_02_左白虛線_1",
+      "materialNames": [
+        "DC_WhitePaint"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_02_左白虛線_2",
+      "materialNames": [
+        "DC_WhitePaint"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_02_左白虛線_3",
+      "materialNames": [
+        "DC_WhitePaint"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_03_右白虛線_1",
+      "materialNames": [
+        "DC_WhitePaint"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_03_右白虛線_2",
+      "materialNames": [
+        "DC_WhitePaint"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_03_右白虛線_3",
+      "materialNames": [
+        "DC_WhitePaint"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_04_白X斜線A",
+      "materialNames": [
+        "DC_WhitePaint"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_05_白X斜線B",
+      "materialNames": [
+        "DC_WhitePaint"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_06_扣分壓管黑線",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_07_前方白色停止線",
+      "materialNames": [
+        "DC_WhitePaint"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_08_長黃線_左",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_09_長黃線_右",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_10_短黃線_1",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_10_短黃線_2",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_10_短黃線_3",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_10_短黃線_4",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_10_短黃線_5",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_10_短黃線_6",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_行人穿越道_01_前方感應壓管",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_行人穿越道_02_扣分壓管黑線",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_行人穿越道_04_斑馬線左邊線",
+      "materialNames": [
+        "DC_WhitePaint"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_行人穿越道_05_斑馬線右邊線",
+      "materialNames": [
+        "DC_WhitePaint"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_行人穿越道_06_斑馬線白條_1",
+      "materialNames": [
+        "DC_WhitePaint"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_行人穿越道_06_斑馬線白條_2",
+      "materialNames": [
+        "DC_WhitePaint"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_行人穿越道_06_斑馬線白條_3",
+      "materialNames": [
+        "DC_WhitePaint"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_行人穿越道_06_斑馬線白條_4",
+      "materialNames": [
+        "DC_WhitePaint"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_行人穿越道_06_斑馬線白條_5",
+      "materialNames": [
+        "DC_WhitePaint"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_行人穿越道_06_斑馬線白條_6",
+      "materialNames": [
+        "DC_WhitePaint"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "ExamGround",
+      "materialNames": [
+        "DC_Concrete"
+      ],
+      "role": "surface"
+    },
+    {
+      "objectName": "Cube_主要幹道_下方道路_Bottom",
+      "materialNames": [
+        "DC_Asphalt"
+      ],
+      "role": "surface"
+    },
+    {
+      "objectName": "Cube_主要幹道_上方道路_Top",
+      "materialNames": [
+        "DC_Asphalt"
+      ],
+      "role": "surface"
+    },
+    {
+      "objectName": "Cube_主要幹道_右側道路_Right",
+      "materialNames": [
+        "DC_Asphalt"
+      ],
+      "role": "surface"
+    },
+    {
+      "objectName": "Cube_主要幹道_左側道路_Left",
+      "materialNames": [
+        "DC_Asphalt"
+      ],
+      "role": "surface"
+    },
+    {
+      "objectName": "Exam_reverse_ParkingBay",
+      "materialNames": [
+        "DC_Asphalt"
+      ],
+      "role": "surface"
+    },
+    {
+      "objectName": "Exam_parallel_ParkingBay",
+      "materialNames": [
+        "DC_Asphalt"
+      ],
+      "role": "surface"
+    },
+    {
+      "objectName": "Cube_上下坡道路面_RampRoad",
+      "materialNames": [
+        "DC_Asphalt"
+      ],
+      "role": "surface"
+    },
+    {
+      "objectName": "Cube_坡道左護牆_RampWall_Left",
+      "materialNames": [
+        "DC_Concrete"
+      ],
+      "role": "barrier"
+    },
+    {
+      "objectName": "Cube_坡道右護牆_RampWall_Right",
+      "materialNames": [
+        "DC_Concrete"
+      ],
+      "role": "barrier"
+    },
+    {
+      "objectName": "Cube_黃線_倒車入庫壓線管",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Cube_黃線_路邊停車壓線管",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Cube_黃線_坡道定點停車壓線管",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Cube_上下坡道路面_RampRoad.001",
+      "materialNames": [
+        "DC_Asphalt"
+      ],
+      "role": "surface"
+    },
+    {
+      "objectName": "Cube_坡道左護牆_RampWall_Left.001",
+      "materialNames": [
+        "DC_Concrete"
+      ],
+      "role": "barrier"
+    },
+    {
+      "objectName": "Cube_坡道右護牆_RampWall_Right.001",
+      "materialNames": [
+        "DC_Concrete"
+      ],
+      "role": "barrier"
+    },
+    {
+      "objectName": "Cube_坡道中間連接路面_RampRoad_Connect",
+      "materialNames": [
+        "DC_Asphalt"
+      ],
+      "role": "surface"
+    },
+    {
+      "objectName": "Cube_坡道中間左護牆_RampWall_Connect_L",
+      "materialNames": [
+        "DC_Concrete"
+      ],
+      "role": "barrier"
+    },
+    {
+      "objectName": "Cube_坡道中間右護牆_RampWall_Connect_R",
+      "materialNames": [
+        "DC_Concrete"
+      ],
+      "role": "barrier"
+    },
+    {
+      "objectName": "Cube_S型_曲線進退實體路面",
+      "materialNames": [
+        "DC_Asphalt"
+      ],
+      "role": "surface"
+    },
+    {
+      "objectName": "ExamSensor_curve_Main",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "sensor"
+    },
+    {
+      "objectName": "Line_斑馬線_1_平面",
+      "materialNames": [
+        "DC_WhitePaint"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_斑馬線_2_平面",
+      "materialNames": [
+        "DC_WhitePaint"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_斑馬線_3_平面",
+      "materialNames": [
+        "DC_WhitePaint"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_斑馬線_4_平面",
+      "materialNames": [
+        "DC_WhitePaint"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_斑馬線_5_平面",
+      "materialNames": [
+        "DC_WhitePaint"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Line_斑馬線_6_平面",
+      "materialNames": [
+        "DC_WhitePaint"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_坡道警示_立柱",
+      "materialNames": [
+        "DC_GalvanizedSteel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_坡道警示_三角框",
+      "materialNames": [
+        "DC_RedEnamel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_坡道警示_三角心",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平行停車_立柱",
+      "materialNames": [
+        "DC_GalvanizedSteel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平行停車_圓盤",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平行停車_紅框",
+      "materialNames": [
+        "DC_RedEnamel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平行停車_扣分板",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_倒車入庫_立柱",
+      "materialNames": [
+        "DC_GalvanizedSteel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_倒車入庫_圓盤",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_倒車入庫_紅框",
+      "materialNames": [
+        "DC_RedEnamel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_倒車入庫_扣分板",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_曲線進退S型_立柱",
+      "materialNames": [
+        "DC_GalvanizedSteel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_曲線進退S型_圓盤",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_曲線進退S型_紅框",
+      "materialNames": [
+        "DC_RedEnamel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_曲線進退S型_扣分板",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_交岔路口_立柱",
+      "materialNames": [
+        "DC_GalvanizedSteel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_交岔路口_三角框",
+      "materialNames": [
+        "DC_RedEnamel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_交岔路口_三角心",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_考驗台立柱",
+      "materialNames": [
+        "DC_GalvanizedSteel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_考驗台顯示燈箱",
+      "materialNames": [
+        "DC_YellowEnamel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Prop_紅綠燈_L型立柱",
+      "materialNames": [
+        "DC_GalvanizedSteel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Prop_紅綠燈_橫向臂",
+      "materialNames": [
+        "DC_GalvanizedSteel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Prop_紅綠燈_綠色外框燈箱",
+      "materialNames": [
+        "DC_GreenSignalHousing"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Exam_Signal_0_鏡面_紅燈",
+      "materialNames": [
+        "DC_RedLens"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Prop_紅綠燈_遮光罩_紅燈",
+      "materialNames": [
+        "DC_GreenSignalHousing"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Exam_Signal_0_鏡面_黃燈",
+      "materialNames": [
+        "DC_YellowLens"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Prop_紅綠燈_遮光罩_黃燈",
+      "materialNames": [
+        "DC_GreenSignalHousing"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Exam_Signal_0_鏡面_綠燈",
+      "materialNames": [
+        "DC_GreenLens"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Prop_紅綠燈_遮光罩_綠燈",
+      "materialNames": [
+        "DC_GreenSignalHousing"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Prop_紅綠燈旁_說明牌立柱",
+      "materialNames": [
+        "DC_GalvanizedSteel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Prop_紅綠燈旁_說明牌板",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道警示_柱_節_0",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道警示_柱_節_1",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道警示_柱_節_2",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道警示_柱_節_3",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道警示_柱_節_4",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道警示_柱_節_5",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道警示_柱_節_6",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道警示_柱_節_7",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道警示_三角紅框",
+      "materialNames": [
+        "DC_RedEnamel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道警示_三角白心",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道警示_附牌",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道號誌柱_節_0",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道號誌柱_節_1",
+      "materialNames": [
+        "DC_YellowEnamel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道號誌柱_節_2",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道號誌柱_節_3",
+      "materialNames": [
+        "DC_YellowEnamel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道號誌柱_節_4",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道號誌柱_節_5",
+      "materialNames": [
+        "DC_YellowEnamel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道號誌柱_節_6",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道號誌柱_節_7",
+      "materialNames": [
+        "DC_YellowEnamel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道_交叉板1",
+      "materialNames": [
+        "DC_YellowEnamel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道_交叉板2",
+      "materialNames": [
+        "DC_YellowEnamel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道_紅燈橫桿",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Exam_railway_LampLeft",
+      "materialNames": [
+        "DC_RedLens"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Exam_railway_LampRight",
+      "materialNames": [
+        "DC_RedLens"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道_說明立柱",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_平交道_說明牌面",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_行人穿越_柱_節_0",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_行人穿越_柱_節_1",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_行人穿越_柱_節_2",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_行人穿越_柱_節_3",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_行人穿越_柱_節_4",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_行人穿越_柱_節_5",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_行人穿越_柱_節_6",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_行人穿越_柱_節_7",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_行人穿越_三角紅框",
+      "materialNames": [
+        "DC_RedEnamel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_行人穿越_三角白心",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_行人穿越_附牌",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_斑馬線停牌_柱_節_0",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_斑馬線停牌_柱_節_1",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_斑馬線停牌_柱_節_2",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_斑馬線停牌_柱_節_3",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_斑馬線停牌_柱_節_4",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_斑馬線停牌_柱_節_5",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_斑馬線停牌_柱_節_6",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_斑馬線停牌_柱_節_7",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_斑馬線停牌_停字紅盤",
+      "materialNames": [
+        "DC_RedEnamel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_斑馬線停牌_停字白邊",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_斑馬線停牌_停字紅心",
+      "materialNames": [
+        "DC_RedEnamel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_行人雙黃燈柱_節_0",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_行人雙黃燈柱_節_1",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_行人雙黃燈柱_節_2",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_行人雙黃燈柱_節_3",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_行人雙黃燈柱_節_4",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_行人雙黃燈柱_節_5",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_行人雙黃燈柱_節_6",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_行人雙黃燈柱_節_7",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_雙黃燈_警示背板",
+      "materialNames": [
+        "DC_YellowEnamel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_雙黃燈_左黃燈",
+      "materialNames": [
+        "DC_YellowLens"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_雙黃燈_右黃燈",
+      "materialNames": [
+        "DC_YellowLens"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_行人_說明立柱",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_行人_說明牌面",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_直線加速入口停牌_柱_節_0",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_直線加速入口停牌_柱_節_1",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_直線加速入口停牌_柱_節_2",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_直線加速入口停牌_柱_節_3",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_直線加速入口停牌_柱_節_4",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_直線加速入口停牌_柱_節_5",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_直線加速入口停牌_柱_節_6",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_直線加速入口停牌_柱_節_7",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_直線加速入口停牌_停字紅盤",
+      "materialNames": [
+        "DC_RedEnamel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_直線加速入口停牌_停字白邊",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_直線加速入口停牌_停字紅心",
+      "materialNames": [
+        "DC_RedEnamel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Cube_起終點停車格_StartEndParking",
+      "materialNames": [
+        "DC_Asphalt"
+      ],
+      "role": "surface"
+    },
+    {
+      "objectName": "ExamSensor_parallel_Left",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "hiddenSensor"
+    },
+    {
+      "objectName": "ExamSensor_parallel_Right",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "hiddenSensor"
+    },
+    {
+      "objectName": "ExamSensor_parallel_Back",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "hiddenSensor"
+    },
+    {
+      "objectName": "ExamSensor_reverse_Left",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "hiddenSensor"
+    },
+    {
+      "objectName": "ExamSensor_reverse_Right",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "hiddenSensor"
+    },
+    {
+      "objectName": "ExamSensor_reverse_Back",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "hiddenSensor"
+    },
+    {
+      "objectName": "Exam_PersonArm_-1",
+      "materialNames": [
+        "DC_GuideBlue"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Exam_PersonArm_1",
+      "materialNames": [
+        "DC_GuideBlue"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Exam_PersonBody",
+      "materialNames": [
+        "DC_GuideBlue"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Exam_PersonHead",
+      "materialNames": [
+        "DC_HumanSkin"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Exam_PersonLeg_-1",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Exam_PersonLeg_1",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Exam_PersonShoe_-1",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Exam_PersonShoe_1",
+      "materialNames": [
+        "DC_BlackRubber"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Cube_直角轉彎_C1_左上_內側路緣_X",
+      "materialNames": [
+        "DC_CurbStripe"
+      ],
+      "role": "barrier"
+    },
+    {
+      "objectName": "Cube_直角轉彎_C1_左上_內側路緣_Z",
+      "materialNames": [
+        "DC_CurbStripe"
+      ],
+      "role": "barrier"
+    },
+    {
+      "objectName": "ExamSensor_rightangle_1_X",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "sensor"
+    },
+    {
+      "objectName": "ExamSensor_rightangle_1_Z",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "sensor"
+    },
+    {
+      "objectName": "Sign_直角轉彎_C1_左上_立柱",
+      "materialNames": [
+        "DC_GalvanizedSteel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_直角轉彎_C1_左上_紅框",
+      "materialNames": [
+        "DC_RedEnamel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_直角轉彎_C1_左上_扣分板",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Cube_直角轉彎_C2_右上_內側路緣_X",
+      "materialNames": [
+        "DC_CurbStripe"
+      ],
+      "role": "barrier"
+    },
+    {
+      "objectName": "Cube_直角轉彎_C2_右上_內側路緣_Z",
+      "materialNames": [
+        "DC_CurbStripe"
+      ],
+      "role": "barrier"
+    },
+    {
+      "objectName": "ExamSensor_rightangle_2_X",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "sensor"
+    },
+    {
+      "objectName": "ExamSensor_rightangle_2_Z",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "sensor"
+    },
+    {
+      "objectName": "Sign_直角轉彎_C2_右上_立柱",
+      "materialNames": [
+        "DC_GalvanizedSteel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_直角轉彎_C2_右上_紅框",
+      "materialNames": [
+        "DC_RedEnamel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_直角轉彎_C2_右上_扣分板",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Cube_直角轉彎_C3_右下_內側路緣_X",
+      "materialNames": [
+        "DC_CurbStripe"
+      ],
+      "role": "barrier"
+    },
+    {
+      "objectName": "Cube_直角轉彎_C3_右下_內側路緣_Z",
+      "materialNames": [
+        "DC_CurbStripe"
+      ],
+      "role": "barrier"
+    },
+    {
+      "objectName": "ExamSensor_rightangle_3_X",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "sensor"
+    },
+    {
+      "objectName": "ExamSensor_rightangle_3_Z",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "sensor"
+    },
+    {
+      "objectName": "Sign_直角轉彎_C3_右下_立柱",
+      "materialNames": [
+        "DC_GalvanizedSteel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_直角轉彎_C3_右下_紅框",
+      "materialNames": [
+        "DC_RedEnamel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_直角轉彎_C3_右下_扣分板",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Cube_直角轉彎_C4_左下_內側路緣_X",
+      "materialNames": [
+        "DC_CurbStripe"
+      ],
+      "role": "barrier"
+    },
+    {
+      "objectName": "Cube_直角轉彎_C4_左下_內側路緣_Z",
+      "materialNames": [
+        "DC_CurbStripe"
+      ],
+      "role": "barrier"
+    },
+    {
+      "objectName": "ExamSensor_rightangle_4_X",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "sensor"
+    },
+    {
+      "objectName": "ExamSensor_rightangle_4_Z",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "sensor"
+    },
+    {
+      "objectName": "Sign_直角轉彎_C4_左下_立柱",
+      "materialNames": [
+        "DC_GalvanizedSteel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_直角轉彎_C4_左下_紅框",
+      "materialNames": [
+        "DC_RedEnamel"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Sign_直角轉彎_C4_左下_扣分板",
+      "materialNames": [
+        "DC_OffWhiteSign"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Cube_黃線_起終點停車格_口字測試管",
+      "materialNames": [
+        "DC_YellowPipe"
+      ],
+      "role": "prop"
+    },
+    {
+      "objectName": "Island_內部抬高島面_01",
+      "materialNames": [
+        "DC_Concrete"
+      ],
+      "role": "surface"
+    },
+    {
+      "objectName": "Road_關卡低平進出肩_01",
+      "materialNames": [
+        "DC_Asphalt"
+      ],
+      "role": "surface"
+    },
+    {
+      "objectName": "Road_關卡低平進出肩_02",
+      "materialNames": [
+        "DC_Asphalt"
+      ],
+      "role": "surface"
+    },
+    {
+      "objectName": "Road_關卡低平進出肩_03",
+      "materialNames": [
+        "DC_Asphalt"
+      ],
+      "role": "surface"
+    }
+  ],
+  "markers": [
+    {
+      "name": "Spawn",
+      "objectName": "CarSpawn_start_end",
+      "facingName": "CarSpawn_start_endFacing"
+    },
+    {
+      "name": "Finish",
+      "objectName": "Exam_start_end_Finish",
+      "facingName": "Exam_start_end_FinishFacing"
+    },
+    {
+      "name": "Spawn",
+      "objectName": "CarSpawn_shift",
+      "facingName": "CarSpawn_shiftFacing"
+    },
+    {
+      "name": "Entry",
+      "objectName": "Exam_shift_Entry",
+      "facingName": "Exam_shift_EntryFacing"
+    },
+    {
+      "name": "Finish",
+      "objectName": "Exam_shift_Finish",
+      "facingName": "Exam_shift_FinishFacing"
+    },
+    {
+      "name": "Spawn",
+      "objectName": "CarSpawn_slope",
+      "facingName": "CarSpawn_slopeFacing"
+    },
+    {
+      "name": "StopZone",
+      "objectName": "Exam_slope_StopZone",
+      "facingName": "Exam_slope_StopZoneFacing"
+    },
+    {
+      "name": "Finish",
+      "objectName": "Exam_slope_Finish",
+      "facingName": "Exam_slope_FinishFacing"
+    },
+    {
+      "name": "Spawn",
+      "objectName": "CarSpawn_curve",
+      "facingName": "CarSpawn_curveFacing"
+    },
+    {
+      "name": "CurveEntry",
+      "objectName": "Exam_curve_CurveEntry",
+      "facingName": "Exam_curve_CurveEntryFacing"
+    },
+    {
+      "name": "CurveMid",
+      "objectName": "Exam_curve_CurveMid",
+      "facingName": "Exam_curve_CurveMidFacing"
+    },
+    {
+      "name": "ForwardStop",
+      "objectName": "Exam_curve_ForwardStop",
+      "facingName": "Exam_curve_ForwardStopFacing"
+    },
+    {
+      "name": "CurveMidReturn",
+      "objectName": "Exam_curve_CurveMidReturn",
+      "facingName": "Exam_curve_CurveMidReturnFacing"
+    },
+    {
+      "name": "CurveReturn",
+      "objectName": "Exam_curve_CurveReturn",
+      "facingName": "Exam_curve_CurveReturnFacing"
+    },
+    {
+      "name": "ReverseFinish",
+      "objectName": "Exam_curve_ReverseFinish",
+      "facingName": "Exam_curve_ReverseFinishFacing"
+    },
+    {
+      "name": "Spawn",
+      "objectName": "CarSpawn_reverse",
+      "facingName": "CarSpawn_reverseFacing"
+    },
+    {
+      "name": "Alignment",
+      "objectName": "Exam_reverse_Alignment",
+      "facingName": "Exam_reverse_AlignmentFacing"
+    },
+    {
+      "name": "Finish",
+      "objectName": "Exam_reverse_Finish",
+      "facingName": "Exam_reverse_FinishFacing"
+    },
+    {
+      "name": "Spawn",
+      "objectName": "CarSpawn_parallel",
+      "facingName": "CarSpawn_parallelFacing"
+    },
+    {
+      "name": "Alignment",
+      "objectName": "Exam_parallel_Alignment",
+      "facingName": "Exam_parallel_AlignmentFacing"
+    },
+    {
+      "name": "Finish",
+      "objectName": "Exam_parallel_Finish",
+      "facingName": "Exam_parallel_FinishFacing"
+    },
+    {
+      "name": "Spawn",
+      "objectName": "CarSpawn_rightangle",
+      "facingName": "CarSpawn_rightangleFacing"
+    },
+    {
+      "name": "Corner1",
+      "objectName": "Exam_rightangle_Corner1",
+      "facingName": "Exam_rightangle_Corner1Facing"
+    },
+    {
+      "name": "Corner2",
+      "objectName": "Exam_rightangle_Corner2",
+      "facingName": "Exam_rightangle_Corner2Facing"
+    },
+    {
+      "name": "Corner3",
+      "objectName": "Exam_rightangle_Corner3",
+      "facingName": "Exam_rightangle_Corner3Facing"
+    },
+    {
+      "name": "Corner4",
+      "objectName": "Exam_rightangle_Corner4",
+      "facingName": "Exam_rightangle_Corner4Facing"
+    },
+    {
+      "name": "Spawn",
+      "objectName": "CarSpawn_railway",
+      "facingName": "CarSpawn_railwayFacing"
+    },
+    {
+      "name": "StopLine",
+      "objectName": "Exam_railway_StopLine",
+      "facingName": "Exam_railway_StopLineFacing"
+    },
+    {
+      "name": "Finish",
+      "objectName": "Exam_railway_Finish",
+      "facingName": "Exam_railway_FinishFacing"
+    },
+    {
+      "name": "Spawn",
+      "objectName": "CarSpawn_zebra",
+      "facingName": "CarSpawn_zebraFacing"
+    },
+    {
+      "name": "StopLine",
+      "objectName": "Exam_zebra_StopLine",
+      "facingName": "Exam_zebra_StopLineFacing"
+    },
+    {
+      "name": "Finish",
+      "objectName": "Exam_zebra_Finish",
+      "facingName": "Exam_zebra_FinishFacing"
+    },
+    {
+      "name": "PedestrianPath_00",
+      "objectName": "Exam_zebra_PedestrianPath_00",
+      "facingName": "Exam_zebra_PedestrianPath_00Facing"
+    },
+    {
+      "name": "PedestrianPath_01",
+      "objectName": "Exam_zebra_PedestrianPath_01",
+      "facingName": "Exam_zebra_PedestrianPath_01Facing"
+    },
+    {
+      "name": "PedestrianPath_02",
+      "objectName": "Exam_zebra_PedestrianPath_02",
+      "facingName": "Exam_zebra_PedestrianPath_02Facing"
+    },
+    {
+      "name": "PedestrianPath_03",
+      "objectName": "Exam_zebra_PedestrianPath_03",
+      "facingName": "Exam_zebra_PedestrianPath_03Facing"
+    },
+    {
+      "name": "Spawn",
+      "objectName": "CarSpawn_junction",
+      "facingName": "CarSpawn_junctionFacing"
+    },
+    {
+      "name": "StopLine",
+      "objectName": "Exam_junction_StopLine",
+      "facingName": "Exam_junction_StopLineFacing"
+    },
+    {
+      "name": "Finish",
+      "objectName": "Exam_junction_Finish",
+      "facingName": "Exam_junction_FinishFacing"
+    }
+  ]
+}

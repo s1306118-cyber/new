@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 3a1f5c0e7b2d4e6f8a9b0c1d2e3f4a51
+  - enabled: 1
+    path: Assets/Scenes/ExamCourse.unity
+    guid: 3cc0805a0b821cb49af03d80d6f4f67a
+  - enabled: 1
+    path: Assets/Scenes/Result.unity
+    guid: 5c3b7e2a9d4f6a8b0c1d2e3f4a5b6c73
+  - enabled: 1
+    path: Assets/DrivingClassPractice/Scenes/02_Ramp.unity
+    guid: a238617a3a66a2c42bf7aa8456e39dd3
+  - enabled: 1
+    path: Assets/DrivingClassPractice/Scenes/03_SCurve.unity
+    guid: b6cf81bc03127144c82e40fa9e97697f
+  - enabled: 1
+    path: Assets/DrivingClassPractice/Scenes/04_ReverseParking.unity
+    guid: fd53834bc40ec0741ba285c5700a80dc
+  - enabled: 1
+    path: Assets/DrivingClassPractice/Scenes/05_ParallelParking.unity
+    guid: 0d45b9345241db5419e7bedac4ff1bf6
+  - enabled: 1
+    path: Assets/DrivingClassPractice/Scenes/06_Railway.unity
+    guid: 773a6726b4b871c4aad695fb848b088f
+  - enabled: 1
+    path: Assets/DrivingClassPractice/Scenes/07_Pedestrian.unity
+    guid: 2a8366dc039172246a4e11f60e8b4a0a
+  - enabled: 1
+    path: Assets/DrivingClassPractice/Scenes/08_Intersection.unity
+    guid: 4a98490ddb2eb9540b74b9636477e90d
+  m_configObjects: {}

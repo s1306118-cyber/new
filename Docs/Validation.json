@@ -1,0 +1,55 @@
+{
+  "maps": [
+    {
+      "id": "02_Ramp",
+      "meshes": 25,
+      "markers": 5,
+      "textureFiles": 15,
+      "blendAndFbx": "passed"
+    },
+    {
+      "id": "03_SCurve",
+      "meshes": 20,
+      "markers": 6,
+      "textureFiles": 15,
+      "blendAndFbx": "passed"
+    },
+    {
+      "id": "04_ReverseParking",
+      "meshes": 21,
+      "markers": 5,
+      "textureFiles": 15,
+      "blendAndFbx": "passed"
+    },
+    {
+      "id": "05_ParallelParking",
+      "meshes": 22,
+      "markers": 5,
+      "textureFiles": 15,
+      "blendAndFbx": "passed"
+    },
+    {
+      "id": "06_Railway",
+      "meshes": 96,
+      "markers": 7,
+      "textureFiles": 15,
+      "blendAndFbx": "passed"
+    },
+    {
+      "id": "07_Pedestrian",
+      "meshes": 56,
+      "markers": 9,
+      "textureFiles": 15,
+      "blendAndFbx": "passed"
+    },
+    {
+      "id": "08_Intersection",
+      "meshes": 76,
+      "markers": 15,
+      "textureFiles": 15,
+      "blendAndFbx": "passed"
+    }
+  ],
+  "unity": "C# syntax checked; Unity Editor not available for compilation or Play Mode testing",
+  "csharpSyntax": "passed (tree-sitter C# parser)"
+}

@@ -1,0 +1,21 @@
+{
+    "enabled": true,
+    "portName": "COM6",
+    "autoDetect": true,
+    "baudRate": 115200,
+    "invertSteer": true,
+    "invertThrottle": false,
+    "invertBrake": false,
+    "steerDeadzone": 0.02,
+    "pedalDeadzone": 0.02,
+    "steerSmoothing": 0.3,
+    "timeoutSeconds": 0.5,
+    "gearSwitch": true,
+    "invertGearSwitch": true,
+    "driveKey": "Q",
+    "reverseKey": "E",
+    "calibrateKey": "F2",
+    "centerKey": "F3",
+    "overlayKey": "F4",
+    "toggleKey": "F5"
+}
